@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>首爾 K-Culture 代訂｜不會韓文，也能訂到餐廳、髮廊與 K-beauty</title>
+<meta name="description" content="給用不了韓國訂位 App 的旅客：透過 CatchTable、Naver 與電話代訂首爾餐廳、髮廊與 K-beauty，並附 3–5 天行程。US$9 起。">
+<meta property="og:title" content="首爾 K-Culture 代訂｜不只給你地址，還給你位子">
+<meta property="og:description" content="首爾餐廳、髮廊、K-beauty 代訂，走 CatchTable、Naver 與電話。加上依訂位排出的 3–5 天行程。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta name="theme-color" content="#FBF7F0">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="ja" href="ja.html">
+<link rel="alternate" hreflang="zh-Hant" href="zh-tw.html">
+<link rel="alternate" hreflang="vi" href="vi.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
+<style>
+  /* ============================================================
+     Seoul K-Culture Concierge — single-file landing page
+     Palette: cream paper, ink, persimmon, sage
+     ============================================================ */
+  :root {
+    --ink: #14110e;
+    --ink-soft: #3a342c;
+    --ink-mute: #6f675b;
+    --cream: #fbf7f0;
+    --cream-2: #f4eee3;
+    --cream-3: #ece3d4;
+    --line: #e0d7c6;
+    --accent: #c0422c;
+    --accent-dark: #973121;
+    --sage: #5c6e58;
+    --radius: 18px;
+    --radius-sm: 12px;
+    --shadow: 0 24px 60px -32px rgba(20, 17, 14, .45);
+    --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Times New Roman", serif;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    --wrap: 1140px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+  }
+
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  img, svg { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+
+  .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+
+  h1, h2, h3, .display {
+    font-family: var(--serif);
+    font-weight: 400;
+    letter-spacing: -0.015em;
+    line-height: 1.1;
+    margin: 0;
+    color: var(--ink);
+  }
+  h1 { font-size: clamp(2.5rem, 6.2vw, 4.3rem); }
+  h2 { font-size: clamp(1.9rem, 3.6vw, 2.9rem); }
+  h3 { font-size: clamp(1.2rem, 1.6vw, 1.42rem); letter-spacing: -0.01em; }
+  p { margin: 0 0 1em; }
+  p:last-child { margin-bottom: 0; }
+
+  .eyebrow {
+    font-size: .72rem;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+    margin: 0 0 14px;
+  }
+  .lede { font-size: clamp(1.02rem, 1.5vw, 1.2rem); color: var(--ink-soft); max-width: 40em; }
+  .muted { color: var(--ink-mute); }
+  .small { font-size: .86rem; line-height: 1.55; }
+
+  section { padding: clamp(56px, 8vw, 104px) 0; }
+  section[id] { scroll-margin-top: 112px; }
+  .rule { height: 1px; background: var(--line); border: 0; margin: 0; }
+
+  /* ---------- buttons ---------- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .55em;
+    padding: 15px 26px;
+    border-radius: 999px;
+    font-family: var(--sans);
+    font-size: .95rem;
+    font-weight: 600;
+    letter-spacing: .01em;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform .18s ease, background-color .18s ease, color .18s ease, border-color .18s ease, box-shadow .18s ease;
+    text-align: center;
+    line-height: 1.2;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 14px 28px -18px rgba(192, 66, 44, .9); }
+  .btn-primary:hover { background: var(--accent-dark); }
+  .btn-dark { background: var(--ink); color: var(--cream); }
+  .btn-dark:hover { background: #000; }
+  .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+  .btn-ghost:hover { border-color: var(--ink); background: #fff; }
+  .btn-block { width: 100%; }
+  .btn-sm { padding: 11px 18px; font-size: .875rem; }
+  .btn:focus-visible, a:focus-visible, summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  /* ---------- language bar ---------- */
+  .lang-bar {
+    background: var(--cream-2);
+    border-bottom: 1px solid var(--line);
+    font-size: .78rem;
+  }
+  .lang-bar .wrap {
+    min-height: 34px;
+    display: flex; align-items: center; justify-content: flex-end; gap: 12px;
+  }
+  .lang-bar .lang-label {
+    font-size: .6rem; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-mute);
+  }
+  .lang-links { display: flex; align-items: center; flex-wrap: wrap; }
+  .lang-links a {
+    padding: 3px 11px; border-left: 1px solid var(--line);
+    color: var(--ink-mute); line-height: 1.35; white-space: nowrap;
+    transition: color .18s ease;
+  }
+  .lang-links a:first-child { border-left: 0; }
+  .lang-links a:hover { color: var(--ink); }
+  .lang-links a[aria-current="page"] { color: var(--accent); font-weight: 700; }
+  @media (max-width: 560px) {
+    .lang-bar .wrap { justify-content: center; }
+    .lang-bar .lang-label { display: none; }
+    .lang-links a { padding: 3px 9px; font-size: .74rem; }
+  }
+
+  /* ---------- header ---------- */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(251, 247, 240, .86);
+    backdrop-filter: saturate(1.4) blur(14px);
+    -webkit-backdrop-filter: saturate(1.4) blur(14px);
+    border-bottom: 1px solid transparent;
+    transition: border-color .25s ease, background-color .25s ease;
+  }
+  .site-header.is-stuck { border-bottom-color: var(--line); }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 74px; }
+  .brand { display: flex; align-items: center; gap: 11px; font-family: var(--serif); font-size: 1.16rem; letter-spacing: -0.01em; }
+  .brand .seal {
+    width: 34px; height: 34px; border-radius: 50%;
+    background: var(--accent); color: #fff;
+    display: grid; place-items: center;
+    font-family: var(--serif); font-size: .92rem; letter-spacing: 0;
+    flex: none;
+  }
+  .brand span.name { display: block; line-height: 1.1; }
+  .brand span.tag { display: block; font-family: var(--sans); font-size: .62rem; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-mute); margin-top: 3px; }
+  .nav-links { display: flex; align-items: center; gap: 30px; }
+  .nav-links a { font-size: .92rem; color: var(--ink-soft); position: relative; }
+  .nav-links a:hover { color: var(--ink); }
+  .nav-links a::after {
+    content: ""; position: absolute; left: 0; right: 100%; bottom: -6px; height: 1px; background: var(--accent);
+    transition: right .22s ease;
+  }
+  .nav-links a:hover::after { right: 0; }
+  .nav-actions { display: flex; align-items: center; gap: 12px; }
+  .menu-toggle { display: none; }
+
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .nav-actions .btn { display: none; }
+    .menu-toggle {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 44px; height: 44px; border-radius: 50%;
+      border: 1px solid var(--line); background: transparent; cursor: pointer;
+    }
+    .menu-toggle svg { width: 20px; height: 20px; }
+    .mobile-menu {
+      display: none; border-top: 1px solid var(--line); background: var(--cream);
+      padding: 12px 24px 22px;
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu a { display: block; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 1rem; }
+    .mobile-menu .btn { margin-top: 16px; }
+    .mobile-menu .mobile-lang { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-top: 18px; }
+    .mobile-menu .mobile-lang a { font-size: .95rem; color: var(--ink-mute); border: 0; padding: 4px 0; }
+    .mobile-menu .mobile-lang a[aria-current="page"] { color: var(--accent); font-weight: 700; }
+  }
+  @media (min-width: 901px) { .mobile-menu { display: none !important; } }
+
+  /* ---------- hero ---------- */
+  .hero { padding-top: clamp(40px, 6vw, 76px); padding-bottom: clamp(48px, 7vw, 92px); position: relative; overflow: hidden; }
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: -240px; right: -180px;
+    width: 620px; height: 620px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, rgba(192, 66, 44, .13), rgba(192, 66, 44, 0) 62%);
+    pointer-events: none;
+  }
+  .hero-grid { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
+  .hero h1 { margin-bottom: 22px; }
+  .hero h1 em { font-style: italic; color: var(--accent); }
+  .hero .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+  .hero .assure {
+    display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 26px;
+    font-size: .85rem; color: var(--ink-mute);
+  }
+  .hero .assure span { display: inline-flex; align-items: center; gap: 7px; }
+  .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--sage); flex: none; }
+
+  .hero-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 26px 26px 22px;
+    box-shadow: var(--shadow);
+    position: relative;
+  }
+  .hero-card .hc-top {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 16px;
+  }
+  .hc-badge {
+    font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 700;
+    color: var(--accent);
+  }
+  .hc-time { font-size: .78rem; color: var(--ink-mute); }
+  .hc-line { display: flex; gap: 12px; padding: 9px 0; font-size: .9rem; align-items: flex-start; }
+  .hc-line .when { color: var(--ink-mute); font-variant-numeric: tabular-nums; width: 52px; flex: none; font-size: .82rem; padding-top: 2px; }
+  .hc-line .what strong { display: block; font-weight: 600; }
+  .hc-line .what span { color: var(--ink-mute); font-size: .8rem; }
+  .hc-foot { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); font-size: .78rem; color: var(--ink-mute); display: flex; justify-content: space-between; gap: 10px; }
+  .hc-stamp {
+    position: absolute; right: -10px; top: -18px;
+    background: var(--sage); color: #fff;
+    font-size: .64rem; letter-spacing: .16em; text-transform: uppercase;
+    padding: 7px 12px; border-radius: 999px;
+    box-shadow: 0 10px 20px -12px rgba(92, 110, 88, .9);
+  }
+
+  @media (max-width: 880px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-card { order: 2; }
+  }
+
+  /* ---------- problem ---------- */
+  .band { background: var(--cream-2); }
+  .band-deep { background: var(--cream-3); }
+  .problem-head { max-width: 44em; margin-bottom: clamp(30px, 4vw, 48px); }
+  .cards-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    padding: 24px 22px;
+  }
+  .card .num {
+    font-family: var(--serif); font-size: 1.05rem; color: var(--accent);
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 30px; height: 30px; border: 1px solid var(--line); border-radius: 50%;
+    margin-bottom: 14px;
+  }
+  .card h3 { margin-bottom: 8px; font-size: 1.12rem; }
+  .card p { font-size: .93rem; color: var(--ink-soft); }
+  @media (max-width: 860px) { .cards-3 { grid-template-columns: 1fr; } }
+
+  /* ---------- services ---------- */
+  .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .service {
+    display: grid; grid-template-columns: 44px 1fr; gap: 16px;
+    padding: 26px 24px; border: 1px solid var(--line); border-radius: var(--radius-sm);
+    background: #fff;
+    transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+  }
+  .service:hover { border-color: var(--ink); transform: translateY(-2px); box-shadow: 0 18px 36px -30px rgba(20,17,14,.6); }
+  .service .icon { width: 44px; height: 44px; border-radius: 12px; background: var(--cream-2); display: grid; place-items: center; }
+  .service .icon svg { width: 22px; height: 22px; stroke: var(--accent); fill: none; stroke-width: 1.6; }
+  .service h3 { font-size: 1.12rem; margin-bottom: 6px; }
+  .service p { font-size: .93rem; color: var(--ink-soft); }
+  .service .tag { display: inline-block; margin-top: 10px; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-mute); }
+  @media (max-width: 860px) { .services-grid { grid-template-columns: 1fr; } }
+
+  /* ---------- steps ---------- */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-top: 1px solid var(--line); }
+  .step { padding: 26px 22px 0 0; position: relative; }
+  .step::before {
+    content: ""; position: absolute; top: -5px; left: 0; width: 9px; height: 9px; border-radius: 50%;
+    background: var(--accent); box-shadow: 0 0 0 4px var(--cream);
+  }
+  .step .n { font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-mute); display: block; margin-bottom: 10px; }
+  .step h3 { font-size: 1.06rem; margin-bottom: 8px; }
+  .step p { font-size: .9rem; color: var(--ink-soft); }
+  @media (max-width: 900px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } .step { padding-bottom: 24px; } }
+
+  /* ---------- sample ---------- */
+  .sample-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 34px; }
+  .day {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius-sm);
+    padding: 20px 18px;
+  }
+  .day .d { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+  .day h3 { font-size: 1rem; margin-bottom: 8px; }
+  .day ul { margin: 0; padding-left: 16px; font-size: .87rem; color: var(--ink-soft); }
+  .day li { margin-bottom: 5px; }
+  @media (max-width: 900px) { .sample-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 520px) { .sample-grid { grid-template-columns: 1fr; } }
+
+  /* ---------- pricing ---------- */
+  .pricing { background: var(--cream-2); }
+  .price-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: clamp(28px, 4vw, 44px); }
+  .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: stretch; }
+  .plan {
+    display: flex; flex-direction: column;
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 28px 26px;
+    position: relative;
+  }
+  .plan.featured { background: var(--ink); color: var(--cream); border-color: var(--ink); box-shadow: var(--shadow); }
+  .plan.featured h3, .plan.featured .price, .plan.featured li { color: var(--cream); }
+  .plan.featured .plan-sub, .plan.featured .fine { color: rgba(251, 247, 240, .68); }
+  .plan-badge {
+    position: absolute; top: -13px; left: 26px;
+    background: var(--accent); color: #fff;
+    font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 700;
+    padding: 6px 12px; border-radius: 999px;
+  }
+  .plan h3 { font-size: 1.3rem; margin-bottom: 4px; }
+  .plan-sub { font-size: .86rem; color: var(--ink-mute); margin-bottom: 18px; min-height: 2.6em; }
+  .price { font-family: var(--serif); font-size: 2.7rem; line-height: 1; letter-spacing: -0.02em; }
+  .price .cur { font-size: 1.4rem; vertical-align: super; margin-right: 2px; }
+  .price .per { font-family: var(--sans); font-size: .78rem; letter-spacing: .04em; color: var(--ink-mute); margin-left: 6px; }
+  .plan.featured .price .per { color: rgba(251,247,240,.6); }
+  .plan ul { list-style: none; padding: 0; margin: 20px 0 24px; font-size: .9rem; }
+  .plan li { position: relative; padding-left: 22px; margin-bottom: 9px; color: var(--ink-soft); }
+  .plan li::before {
+    content: ""; position: absolute; left: 0; top: .55em;
+    width: 9px; height: 5px; border-left: 1.6px solid var(--sage); border-bottom: 1.6px solid var(--sage);
+    transform: rotate(-45deg);
+  }
+  .plan.featured li::before { border-color: #a9bd9f; }
+  .plan .btn { margin-top: auto; }
+  .plan .fine { font-size: .76rem; color: var(--ink-mute); margin-top: 12px; text-align: center; }
+  .plan-launch { font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
+  .plan.featured .plan-launch { color: #e2856f; }
+  .price .was { font-family: var(--sans); font-size: .95rem; color: var(--ink-mute); text-decoration: line-through; text-decoration-thickness: 1px; margin-right: 10px; vertical-align: .8em; white-space: nowrap; }
+  .plan.featured .price .was { color: rgba(251, 247, 240, .55); }
+  @media (max-width: 900px) { .plans { grid-template-columns: 1fr; } .plan-sub { min-height: 0; } }
+
+  /* ---------- fit ---------- */
+  .fit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .fit-list { list-style: none; padding: 0; margin: 0; }
+  .fit-list li { display: flex; gap: 12px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: .95rem; }
+  .fit-list li:last-child { border-bottom: 0; }
+  .fit-list .mark { flex: none; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: .7rem; margin-top: 2px; }
+  .yes .mark { background: rgba(92,110,88,.14); color: var(--sage); }
+  .no .mark { background: rgba(192,66,44,.12); color: var(--accent); }
+  @media (max-width: 820px) { .fit-grid { grid-template-columns: 1fr; gap: 28px; } }
+
+  /* ---------- faq ---------- */
+  .faq-list { border-top: 1px solid var(--line); }
+  details {
+    border-bottom: 1px solid var(--line);
+    padding: 6px 0;
+  }
+  summary {
+    cursor: pointer;
+    list-style: none;
+    padding: 18px 40px 18px 0;
+    position: relative;
+    font-family: var(--serif);
+    font-size: 1.1rem;
+    color: var(--ink);
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "+"; position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+    font-family: var(--sans); font-size: 1.3rem; color: var(--accent); transition: transform .2s ease;
+  }
+  details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+  details p { font-size: .95rem; color: var(--ink-soft); padding: 0 0 20px; max-width: 62ch; }
+
+  /* ---------- apply ---------- */
+  .apply { background: var(--ink); color: var(--cream); }
+  .apply h2 { color: var(--cream); }
+  .apply .lede { color: rgba(251,247,240,.76); }
+  .apply-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 64px); align-items: start; }
+  .apply-card { background: rgba(251,247,240,.06); border: 1px solid rgba(251,247,240,.16); border-radius: var(--radius); padding: 26px; }
+  .apply-card h3 { color: var(--cream); font-size: 1.15rem; margin-bottom: 14px; }
+  .apply-options { display: grid; gap: 10px; }
+  .option {
+    display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    width: 100%; text-align: left; cursor: pointer;
+    background: transparent; color: var(--cream);
+    border: 1px solid rgba(251,247,240,.22); border-radius: 12px;
+    padding: 14px 16px; font-family: var(--sans); font-size: .95rem;
+    transition: background-color .18s ease, border-color .18s ease;
+  }
+  .option:hover { background: rgba(251,247,240,.09); border-color: rgba(251,247,240,.4); }
+  .option .opt-name { font-weight: 600; }
+  .option .opt-price { font-family: var(--serif); font-size: 1.12rem; }
+  .apply-note { margin-top: 16px; font-size: .82rem; color: rgba(251,247,240,.55); }
+  .apply-list { list-style: none; padding: 0; margin: 18px 0 0; font-size: .92rem; color: rgba(251,247,240,.8); }
+  .apply-list li { padding: 8px 0; border-top: 1px solid rgba(251,247,240,.12); display: flex; justify-content: space-between; gap: 16px; }
+  .apply-list span:last-child { color: rgba(251,247,240,.55); }
+  @media (max-width: 860px) { .apply-grid { grid-template-columns: 1fr; } }
+
+  /* ---------- footer ---------- */
+  footer { background: var(--ink); color: rgba(251,247,240,.62); padding: 40px 0 32px; border-top: 1px solid rgba(251,247,240,.12); }
+  .foot-grid { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; font-size: .84rem; }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 20px; }
+  .foot-links a:hover { color: var(--cream); }
+  .foot-lang { margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .82rem; }
+  .foot-lang a { color: rgba(251,247,240,.62); }
+  .foot-lang a:hover { color: var(--cream); }
+  .foot-lang a[aria-current="page"] { color: var(--cream); font-weight: 700; }
+  .foot-brand { display: flex; align-items: center; gap: 10px; color: var(--cream); }
+  .foot-brand .seal { width: 28px; height: 28px; font-size: .78rem; }
+  .disclaimer { margin-top: 26px; font-size: .74rem; line-height: 1.6; color: rgba(251,247,240,.42); max-width: 78ch; }
+
+  /* ---------- toast ---------- */
+  .toast {
+    position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px);
+    background: var(--ink); color: var(--cream);
+    padding: 13px 20px; border-radius: 999px; font-size: .88rem;
+    box-shadow: 0 20px 40px -20px rgba(0,0,0,.6);
+    opacity: 0; pointer-events: none; transition: opacity .22s ease, transform .22s ease; z-index: 100;
+    max-width: min(92vw, 560px); text-align: center;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  /* ---------- mobile sticky cta ---------- */
+  .mobile-cta { display: none; }
+  @media (max-width: 720px) {
+    .mobile-cta {
+      display: flex; gap: 10px; align-items: center; justify-content: space-between;
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+      background: rgba(251,247,240,.94);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--line);
+    }
+    .mobile-cta .from { font-size: .78rem; color: var(--ink-mute); line-height: 1.3; }
+    .mobile-cta .from strong { display: block; font-size: .95rem; color: var(--ink); font-family: var(--serif); }
+    body { padding-bottom: 74px; }
+  }
+
+  /* ---------- reveal ---------- */
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } }
+
+  /* ---------- locale typography ---------- */
+  :root {
+    --serif: "Songti TC", Songti, "PMingLiU", "Noto Serif TC", "Times New Roman", serif;
+    --sans: "PingFang TC", "PingFang", "Microsoft JhengHei", "Noto Sans TC", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body { line-height: 1.85; letter-spacing: .012em; }
+  h1, h2, h3, .display { line-height: 1.32; letter-spacing: .004em; }
+  h1 { font-size: clamp(1.9rem, 4.4vw, 3.1rem); }
+  h2 { font-size: clamp(1.55rem, 3.1vw, 2.4rem); }
+  .hero h1 em { font-style: normal; }
+  .eyebrow { letter-spacing: .16em; }
+  .price { letter-spacing: 0; }
+  summary { line-height: 1.62; }
+  .hc-badge, .hc-stamp, .plan-badge, .step .n, .day .d, .service .tag,
+  .brand span.tag { letter-spacing: .1em; }</style>
+</head>
+<body>
+<!-- ============================== HEADER ============================== -->
+<header class="site-header" id="top">
+  <div class="lang-bar">
+    <div class="wrap">
+      <span class="lang-label">語言</span>
+      <nav class="lang-links" aria-label="語言">
+        <a href="index.html" hreflang="en" lang="en">EN</a>
+        <a href="ja.html" hreflang="ja" lang="ja">日本語</a>
+        <a href="zh-tw.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a>
+        <a href="vi.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+      </nav>
+    </div>
+  </div>
+  <div class="wrap">
+    <nav class="nav" aria-label="主選單">
+      <a class="brand" href="#top">
+        <span class="seal" aria-hidden="true">서</span>
+        <span>
+          <span class="name">Seoul K-Culture Concierge</span>
+          <span class="tag">訂位 · 髮廊 · 行程</span>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="#problem">為什麼難訂</a>
+        <a href="#services">我能代訂什麼</a>
+        <a href="#pricing">方案</a>
+        <a href="#faq">常見問題</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="#pricing">看方案</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="開啟選單" aria-expanded="false" aria-controls="mobileMenu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="wrap" style="padding:0">
+      <a href="#problem">為什麼難訂</a>
+      <a href="#services">我能代訂什麼</a>
+      <a href="#pricing">方案</a>
+      <a href="#faq">常見問題</a>
+      <a class="btn btn-primary btn-block" href="#pricing">看方案</a>
+      <div class="mobile-lang">
+        <a href="index.html" hreflang="en" lang="en">English</a>
+        <a href="ja.html" hreflang="ja" lang="ja">日本語</a>
+        <a href="zh-tw.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a>
+        <a href="vi.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================== HERO ============================== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">首爾 · 中文溝通 · 不需要韓國門號</p>
+      <h1>餐廳找到了，<br>接下來是<em>訂到位子。</em></h1>
+      <p class="lede">
+        首爾最紅的店，都藏在「假設你會說韓文」的訂位系統裡：CatchTable 韓國版註冊要 010 門號、Naver 預約得先有帳號、電話那頭只說韓文。我幫你訂下來，也幫你把前後 3–5 天排成一條走得完的路線。
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pricing">看方案 — US$9 起</a>
+        <a class="btn btn-ghost" href="#how">怎麼運作</a>
+      </div>
+      <div class="assure">
+        <span><i class="dot"></i>12 小時內回覆</span>
+        <span><i class="dot"></i>透過 CatchTable、Naver 或電話代訂</span>
+        <span><i class="dot"></i>餐費現場付給店家</span>
+      </div>
+    </div>
+
+    <aside class="hero-card" aria-label="訂位確認範例">
+      <span class="hc-stamp">已確認</span>
+      <div class="hc-top">
+        <span class="hc-badge">首爾 · 4 天行程</span>
+        <span class="hc-time">第 2 天／共 4 天</span>
+      </div>
+      <div class="hc-line"><span class="when">09:30</span><span class="what"><strong>景福宮</strong><span>韓服已租好 · 10:00 守門將換崗</span></span></div>
+<div class="hc-line"><span class="when">12:30</span><span class="what"><strong>益善洞午餐</strong><span>韓屋巷弄 · 避開尖峰時段</span></span></div>
+<div class="hc-line"><span class="when">17:00</span><span class="what"><strong>仁寺洞喝茶</strong><span>已訂 2 位 · 90 分鐘</span></span></div>
+<div class="hc-line"><span class="when">19:00</span><span class="what"><strong>廣藏市場</strong><span>綠豆煎餅、麻藥飯捲 · 現金</span></span></div>
+      <div class="hc-foot"><span>附 Naver Map 地點</span><span>中文‧韓文地址</span></div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============================== PROBLEM ============================== -->
+<section class="band" id="problem">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">卡住的地方</p>
+      <h2>首爾很好走。難的是訂位。</h2>
+      <p class="lede" style="margin-top:18px">
+        交通簡單、到處都有得吃、城市也安全。真正卡住的只有一件事：訂位。三面牆，照順序來。
+      </p>
+    </div>
+    <div class="cards-3">
+      <article class="card reveal">
+        <span class="num">1</span>
+        <h3>只有韓文的 App</h3>
+        <p>CatchTable 韓國版註冊要 010 手機號。中文版不用號碼，但只涵蓋有加入的餐廳——你在 IG 上看到的那幾家，多半沒加入。</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">2</span>
+        <h3>十分鐘的電話</h3>
+        <p>小店、髮廊、K-beauty 多半只收電話訂位，講韓文，也不回 email。飯店櫃檯能幫忙，但櫃檯關了、或電話整個下午都在忙線。</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">3</span>
+        <h3>客滿那面牆</h3>
+        <p>熱門店提前幾天放位子，在韓國國內就訂滿。等你落地，19:00 的位子沒了，門口的候位平板也還是韓文。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== SERVICES ============================== -->
+<section id="services">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">我實際做的事</p>
+      <h2>四件事，做到位。</h2>
+    </div>
+    <div class="services-grid">
+      <article class="service reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4v7a3 3 0 0 0 6 0V4M7 4v16"/><path d="M17 4c-1.5 2-2 4.5-2 7 0 2 .7 3 2 3v6"/></svg></div>
+        <div>
+          <h3>餐廳訂位</h3>
+          <p>從米其林板前到只有 12 個位子的麵店。CatchTable Global、Naver 預約、電話、IG 私訊——店家實際用哪個，我就用哪個，再把訂位截圖和韓文地址傳給你。</p>
+          <span class="tag">一個人也能訂</span>
+        </div>
+      </article>
+      <article class="service reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c3 3 5 6 5 9a5 5 0 0 1-10 0c0-3 2-6 5-9Z"/><path d="M9 14c1.5 1 4.5 1 6 0"/></svg></div>
+        <div>
+          <h3>髮廊與 K-beauty</h3>
+          <p>剪、染、燙，或頭皮護理。依你的髮質和預算挑店；有的話，選會說中文的設計師。長度與髮量的加價，坐下前先確認。</p>
+          <span class="tag">平日通常訂得到</span>
+        </div>
+      </article>
+      <article class="service reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg></div>
+        <div>
+          <h3>3–5 天行程</h3>
+          <p>一天一個區域，不硬塞五個。美食、韓劇場景、美妝採買串成一條有真實車程、公休日與雨備的路線，附 Naver Map 地點，載入後可離線看。</p>
+          <span class="tag">跟著訂位排</span>
+        </div>
+      </article>
+      <article class="service reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 15a3 3 0 0 1-3 3H8l-5 3V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3Z"/><path d="M8 9h8M8 13h5"/></svg></div>
+        <div>
+          <h3>旅途中支援</h3>
+          <p>臨時改行程、店沒開、排隊要兩小時——直接私訊我。當天重訂、換區域、即時翻譯，用 WhatsApp、KakaoTalk 或 LINE。</p>
+          <span class="tag">Premium 方案</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== LOCAL BAND ============================== -->
+<section class="band-deep" id="local">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">台灣、香港旅客最常問</p>
+      <h2>三個最常被交代的任務。</h2>
+      <p class="lede" style="margin-top:18px">
+        十個委託裡，大概有八個是這三件事。
+      </p>
+    </div>
+    <div class="cards-3">
+      <article class="card reveal">
+        <h3>聖水、明洞的排隊店</h3>
+        <p>只收現場候位的咖啡廳、選物店，我先排好時段，或找同區、同樣好吃的替代。</p>
+      </article>
+      <article class="card reveal">
+        <h3>米其林與烤肉名店</h3>
+        <p>放位時間、訂金規則（CatchTable 的訂金用你的卡刷）、人數變更，都先講清楚再訂。</p>
+      </article>
+      <article class="card reveal">
+        <h3>美妝採買與退稅</h3>
+        <p>從 Olive Young 到免稅店的路線、退稅單怎麼拿、機場在哪裡辦，整理成一張卡給你。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== HOW ============================== -->
+<section class="band" id="how">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">怎麼運作</p>
+      <h2>四個步驟，不用來回問。</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <span class="n">Step 01</span>
+        <h3>告訴我這趟旅行</h3>
+        <p>日期、住哪一區、幾個人，還有三個絕對不能錯過的。三分鐘，只填一次。</p>
+      </div>
+      <div class="step reveal">
+        <span class="n">Step 02</span>
+        <h3>收到行程或候選清單</h3>
+        <p>每個時段給兩個備案，連移動要花多少時間一起標。</p>
+      </div>
+      <div class="step reveal">
+        <span class="n">Step 03</span>
+        <h3>我訂，你確認</h3>
+        <p>截圖、韓文確認訊息、中韓雙語地址。需要訂金的話，由你直接付給店家。</p>
+      </div>
+      <div class="step reveal">
+        <span class="n">Step 04</span>
+        <h3>人到了就好</h3>
+        <p>名字已經在名單上。真的出狀況，我已經在跑備案。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== SAMPLE ============================== -->
+<section id="sample">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">一個範例</p>
+      <h2>四天，可以這樣走。</h2>
+      <p class="lede" style="margin-top:18px">
+        只是一個例子，不是模板。每次都依你的日期、飯店和想吃的東西重排。
+      </p>
+    </div>
+    <div class="sample-grid">
+      <article class="day reveal">
+        <p class="d">Day 1</p>
+        <h3>明洞與南山</h3>
+        <ul>
+          <li>入住、買 T-money</li>
+          <li>小吃街先走一圈再買</li>
+          <li>搭纜車上山看黃昏的首爾塔</li>
+        </ul>
+      </article>
+      <article class="day reveal">
+        <p class="d">Day 2</p>
+        <h3>鐘路與宮殿</h3>
+        <ul>
+          <li>景福宮、韓服、10:00 換崗</li>
+          <li>益善洞午餐</li>
+          <li>廣藏市場晚餐</li>
+        </ul>
+      </article>
+      <article class="day reveal">
+        <p class="d">Day 3</p>
+        <h3>聖水與漢江</h3>
+        <ul>
+          <li>人潮前逛 Olive Young</li>
+          <li>首爾林，慢慢吃午餐</li>
+          <li>汝矣島漢江野餐</li>
+        </ul>
+      </article>
+      <article class="day reveal">
+        <p class="d">Day 4</p>
+        <h3>弘大與返程</h3>
+        <ul>
+          <li>早午餐、最後採買</li>
+          <li>AREX 到仁川</li>
+          <li>安檢前辦退稅</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PRICING ============================== -->
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="price-head reveal">
+      <div>
+        <p class="eyebrow">方案</p>
+        <h2>付的是訂位，不是猜測。</h2>
+      </div>
+      <p class="small muted" style="max-width:26em">
+        單次收費，以 USD 計價，沒有訂閱。餐費、沙龍費現場直接付給店家，我不加價。
+      </p>
+    </div>
+
+    <div class="plans">
+      <article class="plan reveal" id="plan-basic">
+        <h3>基本</h3>
+        <p class="plan-sub">一個訂位，從頭做到尾。</p>
+        <p class="plan-launch">開幕優惠價</p>
+        <div class="price"><span class="was">$15</span><span class="cur">$</span>9<span class="per">單次</span></div>
+        <ul>
+          <li>1 個訂位需求（餐廳或 K-beauty）</li>
+          <li>透過 CatchTable Global、Naver 或電話代訂</li>
+          <li>訂位截圖＋韓文地址卡</li>
+          <li>客滿時給兩個替代方案</li>
+          <li>48 小時內完成</li>
+        </ul>
+        <button class="btn btn-ghost btn-block" data-tier="basic" data-plan="基本" data-price="9">
+          從基本開始
+        </button>
+        <p class="fine">只有一頓飯非吃到不可，選這個</p>
+      </article>
+      <article class="plan featured reveal" id="plan-standard">
+        <span class="plan-badge">最多人選</span>
+        <h3>標準</h3>
+        <p class="plan-sub">位子，還有位子前後的那幾天。</p>
+        <p class="plan-launch">開幕優惠價</p>
+        <div class="price"><span class="was">$29</span><span class="cur">$</span>19<span class="per">單次</span></div>
+        <ul>
+          <li>基本方案全部內容</li>
+          <li>2–5 天行程，逐小時排</li>
+          <li>含 2 個訂位</li>
+          <li>免費附 Seoul K-Culture Insider Guide PDF（價值 US$4.90）</li>
+          <li>Naver Map 地點＋韓文點餐小抄</li>
+          <li>一次修改 · 72 小時內</li>
+        </ul>
+        <button class="btn btn-primary btn-block" data-tier="standard" data-plan="標準" data-price="19">
+          要標準方案
+        </button>
+        <p class="fine">第一次來首爾，通常選這個</p>
+      </article>
+      <article class="plan reveal" id="plan-premium">
+        <h3>旗艦</h3>
+        <p class="plan-sub">整趟旅行，加上找得到人。</p>
+        <p class="plan-launch">開幕優惠價</p>
+        <div class="price"><span class="was">$49</span><span class="cur">$</span>39<span class="per">單次</span></div>
+        <ul>
+          <li>標準方案全部內容</li>
+          <li>含最多 4 個訂位</li>
+          <li>免費附 Seoul K-Culture Insider Guide PDF（價值 US$4.90）</li>
+          <li>景點之間交通說明</li>
+          <li>旅途中 WhatsApp／KakaoTalk／LINE 支援</li>
+          <li>24 小時優先處理</li>
+        </ul>
+        <button class="btn btn-ghost btn-block" data-tier="premium" data-plan="旗艦" data-price="39">
+          升級旗艦
+        </button>
+        <p class="fine">五天行程，或三人以上</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FIT ============================== -->
+<section id="fit">
+  <div class="wrap fit-grid">
+    <div class="reveal">
+      <p class="eyebrow">適合</p>
+      <h2 style="margin-bottom:18px">這適合誰</h2>
+      <ul class="fit-list yes">
+        <li><span class="mark">✓</span><span>第一次或第二次來首爾，3–7 天，用中文旅行。</span></li>
+        <li><span class="mark">✓</span><span>存了兩三家店，卻沒有任何辦法訂位。</span></li>
+        <li><span class="mark">✓</span><span>想看 K-food、K-drama、K-beauty 的「現在」，不是通用清單。</span></li>
+        <li><span class="mark">✓</span><span>一個人旅行——首爾很多餐廳根本沒有單人網路訂位。</span></li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">不適合</p>
+      <h2 style="margin-bottom:18px">我不做的事</h2>
+      <ul class="fit-list no">
+        <li><span class="mark">✕</span><span>機票、飯店、簽證的代辦與建議。</span></li>
+        <li><span class="mark">✕</span><span>醫療或醫美療程的判斷。皮膚科的預約時段我可以訂，但要做什麼療程請由診所判斷。</span></li>
+        <li><span class="mark">✕</span><span>保證訂到真的客滿的店。我給的是誠實的替代方案。</span></li>
+        <li><span class="mark">✕</span><span>代墊訂金或餐費。一律由你直接付給店家。</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FAQ ============================== -->
+<section class="band" id="faq">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">常見問題</p>
+      <h2>下訂之前。</h2>
+    </div>
+    <div class="faq-list reveal">
+      <details>
+        <summary>需要韓國手機號嗎？</summary>
+        <p>不用，這就是重點。需要門號的地方，我用我的韓國號碼和帳號；英文或中文工具能解決的，就用那些。你自己的號碼，是店家臨時有事時找你用的。</p>
+      </details>
+      <details>
+        <summary>客滿的店你訂得到嗎？</summary>
+        <p>有時候可以，不總是——保證訂得到的，多半是猜的。我會做的是：查準放位時間、用遠端候位、抓好現場排隊的時機，並在同一個區域先留一個很強的備案，讓那個晚上還是成立的。</p>
+      </details>
+      <details>
+        <summary>到底多快？</summary>
+        <p>訊息 12 小時內回覆，通常更快。基本訂位一般 24–48 小時確認。行程 72 小時，出發日在七天內則 24 小時。當天急件可以談，請在付款前先問。</p>
+      </details>
+      <details>
+        <summary>餐費要付給你嗎？</summary>
+        <p>不用。你在店裡直接付，用韓元。少數餐廳在 CatchTable 收訂金，那筆由你用你的卡付，規則我會在確認前先報給你。我不經手你的錢。</p>
+      </details>
+      <details>
+        <summary>當天店沒開怎麼辦？</summary>
+        <p>公休日、休息時間、最後點餐，我在提案前就查過——首爾休息的店比旅客想的多，而且不是固定星期幾。訂位後有變動，我會馬上告訴你，換到清單上的備案。</p>
+      </details>
+      <details>
+        <summary>你們跟 CatchTable、Naver、Olive Young 有關係嗎？</summary>
+        <p>沒有。這是一個人首爾經營的獨立服務，只是像你如果有韓國門號那樣去用這些平台。沒有任何品牌背書或贊助。</p>
+      </details>
+      <details>
+        <summary>可以用中文溝通嗎？</summary>
+        <p>可以。訊息往來用中文。到店裡要用的韓文句子、指給店員看的短句，我也會一起給你。</p>
+      </details>
+      <details>
+        <summary>如果做不到呢？</summary>
+        <p>付款前就告訴你。日期配合不了、或要求不現實，我會直接說不，並告訴你怎麼改才成。那個回覆是免費的。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== APPLY ============================== -->
+<section class="apply" id="apply">
+  <div class="wrap apply-grid">
+    <div class="reveal">
+      <p class="eyebrow" style="color:#e2856f">從這裡開始</p>
+      <h2>把日期給我，我回你能做到什麼。</h2>
+      <p class="lede" style="margin-top:20px">
+        選一個方案就會進到需求表。寫下日期、住哪一區、最不想錯過的那一家，我回你一份行程、一個確認，或一句誠實的「這次做不到」。
+      </p>
+      <ul class="apply-list">
+        <li><span>回覆時間</span><span>12 小時內</span></li>
+        <li><span>可訂範圍</span><span>60 天前</span></li>
+        <li><span>語言</span><span>中文 · 韓文 · 英文</span></li>
+        <li><span>取消</span><span>開始作業前全額退費</span></li>
+      </ul>
+    </div>
+
+    <div class="apply-card reveal">
+      <h3>選一個方案</h3>
+      <div class="apply-options">
+        <button class="option" data-tier="basic" data-plan="基本" data-price="9">
+          <span><span class="opt-name">基本</span><br><span class="small" style="color:rgba(251,247,240,.6)">1 個訂位</span></span>
+          <span class="opt-price">$9</span>
+        </button>
+        <button class="option" data-tier="standard" data-plan="標準" data-price="19">
+          <span><span class="opt-name">標準</span><br><span class="small" style="color:rgba(251,247,240,.6)">行程＋2 個訂位＋PDF</span></span>
+          <span class="opt-price">$19</span>
+        </button>
+        <button class="option" data-tier="premium" data-plan="旗艦" data-price="39">
+          <span><span class="opt-name">旗艦</span><br><span class="small" style="color:rgba(251,247,240,.6)">整趟＋最多 4 個訂位＋支援＋PDF</span></span>
+          <span class="opt-price">$39</span>
+        </button>
+      </div>
+      <p class="apply-note">
+        需求 12 小時內回覆。在你確認日期與第一個訂位之前，不會請你付款。
+      </p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <a class="foot-brand" href="#top">
+        <span class="seal" aria-hidden="true">서</span>
+        <span>Seoul K-Culture Concierge</span>
+      </a>
+      <div class="foot-links">
+        <a href="#services">服務項目</a>
+        <a href="#pricing">方案</a>
+        <a href="#faq">常見問題</a>
+        <a href="#apply">提出需求</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+      </div>
+    </div>
+    <p class="foot-lang">
+        <a href="index.html" hreflang="en" lang="en">English</a>
+        <a href="ja.html" hreflang="ja" lang="ja">日本語</a>
+        <a href="zh-tw.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a>
+        <a href="vi.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+    </p>
+    <p class="disclaimer">
+      位於首爾的獨立 concierge 服務，與 CatchTable、Naver、Kakao、Olive Young 無合作、背書或贊助關係。餐廳、髮廊與店家的資訊、公休日與價格屬店家所有，可能隨時變動——每一筆訂位都先向店家確認後才寄給你。© 2027 Seoul K-Culture Concierge.
+    </p>
+  </div>
+</footer>
+
+<!-- mobile bottom CTA -->
+<div class="mobile-cta">
+  <div class="from"><strong>US$9 起</strong>單次收費，不用訂閱</div>
+  <a class="btn btn-primary btn-sm" href="#pricing">看方案</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* =====================================================================
+   CONFIG — same contract as index.html.
+   Order of use: tier checkout link -> shared form (tier passed as ?tier=)
+   -> email fallback. Empty strings are skipped.
+   ===================================================================== */
+const CONFIG = {
+  checkout: { basic: "", standard: "", premium: "" },
+  form: "",
+  email: "hello@example.com"
+};
+
+const MAIL = {
+  "subject": "首爾代訂 — {plan}（${price}）需求",
+  "body": [
+    "你好，",
+    "",
+    "我想選 {plan} 方案（${price}）。",
+    "",
+    "首爾的日期：",
+    "住在哪一區：",
+    "人數：",
+    "最不想錯過的一家店：",
+    "",
+    "謝謝！"
+  ],
+  "toast": "還沒接上結帳連結 — 請在 CONFIG.checkout 填入。",
+  "openMenu": "開啟選單",
+  "closeMenu": "關閉選單"
+};
+
+function toast(message) {
+  const el = document.getElementById("toast");
+  el.textContent = message;
+  el.classList.add("show");
+  clearTimeout(el._t);
+  el._t = setTimeout(() => el.classList.remove("show"), 4200);
+}
+
+function fillTpl(tpl, plan, price) {
+  return String(tpl).replace(/\{plan\}/g, plan).replace(/\{price\}/g, price);
+}
+
+function startPlan(tier, planName, price) {
+  const checkout = (CONFIG.checkout[tier] || "").trim();
+  if (checkout) {
+    window.location.href = checkout;
+    return;
+  }
+  if ((CONFIG.form || "").trim()) {
+    const base = CONFIG.form.trim();
+    const url = base + (base.includes("?") ? "&" : "?") + "tier=" + encodeURIComponent(tier);
+    window.location.href = url;
+    return;
+  }
+  if ((CONFIG.email || "").trim() && !CONFIG.email.includes("example.com")) {
+    const plan = planName || tier;
+    const subject = fillTpl(MAIL.subject, plan, price);
+    const body = MAIL.body.map(function (line) {
+      return fillTpl(line, plan, price);
+    }).join("\n");
+    window.location.href = "mailto:" + CONFIG.email.trim() +
+      "?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(body);
+    return;
+  }
+  toast(MAIL.toast);
+}
+
+document.querySelectorAll("[data-tier]").forEach(function (btn) {
+  btn.addEventListener("click", function (event) {
+    event.preventDefault();
+    startPlan(btn.dataset.tier, btn.dataset.plan, btn.dataset.price);
+  });
+});
+
+/* header shadow on scroll */
+const header = document.querySelector(".site-header");
+const onScroll = () => header.classList.toggle("is-stuck", window.scrollY > 8);
+onScroll();
+window.addEventListener("scroll", onScroll, { passive: true });
+
+/* mobile menu */
+const toggle = document.getElementById("menuToggle");
+const menu = document.getElementById("mobileMenu");
+if (toggle && menu) {
+  toggle.addEventListener("click", () => {
+    const open = menu.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? MAIL.closeMenu : MAIL.openMenu);
+  });
+  menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+    menu.classList.remove("open");
+    toggle.setAttribute("aria-expanded", "false");
+  }));
+}
+
+/* gentle reveal on scroll */
+const revealEls = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("in");
+        io.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+  revealEls.forEach(el => io.observe(el));
+} else {
+  revealEls.forEach(el => el.classList.add("in"));
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "首爾 K-Culture 代訂",
+  "serviceType": "旅遊 concierge — 餐廳、髮廊、K-beauty 代訂與行程規劃",
+  "description": "給用不了韓國訂位 App 的旅客：透過 CatchTable、Naver 與電話代訂首爾餐廳、髮廊與 K-beauty，並附 3–5 天行程。US$9 起。",
+  "areaServed": {
+    "@type": "City",
+    "name": "Seoul"
+  },
+  "availableLanguage": [
+    "zh-Hant",
+    "ko",
+    "en"
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "基本",
+      "price": "9",
+      "priceCurrency": "USD",
+      "description": "代訂 1 個餐廳或 K-beauty 訂位，附訂位截圖與韓文地址卡。"
+    },
+    {
+      "@type": "Offer",
+      "name": "標準",
+      "price": "19",
+      "priceCurrency": "USD",
+      "description": "2–5 天逐小時行程，含 2 個訂位、Naver Map 地點與 Seoul K-Culture Insider Guide PDF。"
+    },
+    {
+      "@type": "Offer",
+      "name": "旗艦",
+      "price": "39",
+      "priceCurrency": "USD",
+      "description": "全程行程、最多 4 個訂位、交通說明、旅途中的即時支援與 Insider Guide PDF。"
+    }
+  ]
+}
+</script>
+</body>
+</html>

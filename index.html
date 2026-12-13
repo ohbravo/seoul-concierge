@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seoul K-Culture Concierge — restaurant, salon and K-beauty bookings for visitors</title>
+<meta name="description" content="A Seoul concierge for travellers who can't use Korean booking apps. Restaurant, hair salon and K-beauty reservations through CatchTable, Naver and phone — plus a custom 3–5 day K-culture itinerary. From $9.">
+<meta property="og:title" content="Seoul K-Culture Concierge — get the table, not just the address">
+<meta property="og:description" content="Restaurant, salon and K-beauty reservations in Seoul, booked through CatchTable, Naver and phone. Plus a 3–5 day K-culture itinerary built around them.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FBF7F0">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="ja" href="ja.html">
+<link rel="alternate" hreflang="zh-Hant" href="zh-tw.html">
+<link rel="alternate" hreflang="vi" href="vi.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
+
+<style>
+  /* ============================================================
+     Seoul K-Culture Concierge — single-file landing page
+     Palette: cream paper, ink, persimmon, sage
+     ============================================================ */
+  :root {
+    --ink: #14110e;
+    --ink-soft: #3a342c;
+    --ink-mute: #6f675b;
+    --cream: #fbf7f0;
+    --cream-2: #f4eee3;
+    --cream-3: #ece3d4;
+    --line: #e0d7c6;
+    --accent: #c0422c;
+    --accent-dark: #973121;
+    --sage: #5c6e58;
+    --radius: 18px;
+    --radius-sm: 12px;
+    --shadow: 0 24px 60px -32px rgba(20, 17, 14, .45);
+    --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Times New Roman", serif;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    --wrap: 1140px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+  }
+
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  img, svg { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+
+  .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+
+  h1, h2, h3, .display {
+    font-family: var(--serif);
+    font-weight: 400;
+    letter-spacing: -0.015em;
+    line-height: 1.1;
+    margin: 0;
+    color: var(--ink);
+  }
+  h1 { font-size: clamp(2.5rem, 6.2vw, 4.3rem); }
+  h2 { font-size: clamp(1.9rem, 3.6vw, 2.9rem); }
+  h3 { font-size: clamp(1.2rem, 1.6vw, 1.42rem); letter-spacing: -0.01em; }
+  p { margin: 0 0 1em; }
+  p:last-child { margin-bottom: 0; }
+
+  .eyebrow {
+    font-size: .72rem;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+    margin: 0 0 14px;
+  }
+  .lede { font-size: clamp(1.02rem, 1.5vw, 1.2rem); color: var(--ink-soft); max-width: 40em; }
+  .muted { color: var(--ink-mute); }
+  .small { font-size: .86rem; line-height: 1.55; }
+
+  section { padding: clamp(56px, 8vw, 104px) 0; }
+  section[id] { scroll-margin-top: 112px; }
+  .rule { height: 1px; background: var(--line); border: 0; margin: 0; }
+
+  /* ---------- buttons ---------- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .55em;
+    padding: 15px 26px;
+    border-radius: 999px;
+    font-family: var(--sans);
+    font-size: .95rem;
+    font-weight: 600;
+    letter-spacing: .01em;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform .18s ease, background-color .18s ease, color .18s ease, border-color .18s ease, box-shadow .18s ease;
+    text-align: center;
+    line-height: 1.2;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 14px 28px -18px rgba(192, 66, 44, .9); }
+  .btn-primary:hover { background: var(--accent-dark); }
+  .btn-dark { background: var(--ink); color: var(--cream); }
+  .btn-dark:hover { background: #000; }
+  .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+  .btn-ghost:hover { border-color: var(--ink); background: #fff; }
+  .btn-block { width: 100%; }
+  .btn-sm { padding: 11px 18px; font-size: .875rem; }
+  .btn:focus-visible, a:focus-visible, summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  /* ---------- language bar ---------- */
+  .lang-bar {
+    background: var(--cream-2);
+    border-bottom: 1px solid var(--line);
+    font-size: .78rem;
+  }
+  .lang-bar .wrap {
+    min-height: 34px;
+    display: flex; align-items: center; justify-content: flex-end; gap: 12px;
+  }
+  .lang-bar .lang-label {
+    font-size: .6rem; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-mute);
+  }
+  .lang-links { display: flex; align-items: center; flex-wrap: wrap; }
+  .lang-links a {
+    padding: 3px 11px; border-left: 1px solid var(--line);
+    color: var(--ink-mute); line-height: 1.35; white-space: nowrap;
+    transition: color .18s ease;
+  }
+  .lang-links a:first-child { border-left: 0; }
+  .lang-links a:hover { color: var(--ink); }
+  .lang-links a[aria-current="page"] { color: var(--accent); font-weight: 700; }
+  @media (max-width: 560px) {
+    .lang-bar .wrap { justify-content: center; }
+    .lang-bar .lang-label { display: none; }
+    .lang-links a { padding: 3px 9px; font-size: .74rem; }
+  }
+
+  /* ---------- header ---------- */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(251, 247, 240, .86);
+    backdrop-filter: saturate(1.4) blur(14px);
+    -webkit-backdrop-filter: saturate(1.4) blur(14px);
+    border-bottom: 1px solid transparent;
+    transition: border-color .25s ease, background-color .25s ease;
+  }
+  .site-header.is-stuck { border-bottom-color: var(--line); }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 74px; }
+  .brand { display: flex; align-items: center; gap: 11px; font-family: var(--serif); font-size: 1.16rem; letter-spacing: -0.01em; }
+  .brand .seal {
+    width: 34px; height: 34px; border-radius: 50%;
+    background: var(--accent); color: #fff;
+    display: grid; place-items: center;
+    font-family: var(--serif); font-size: .92rem; letter-spacing: 0;
+    flex: none;
+  }
+  .brand span.name { display: block; line-height: 1.1; }
+  .brand span.tag { display: block; font-family: var(--sans); font-size: .62rem; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-mute); margin-top: 3px; }
+  .nav-links { display: flex; align-items: center; gap: 30px; }
+  .nav-links a { font-size: .92rem; color: var(--ink-soft); position: relative; }
+  .nav-links a:hover { color: var(--ink); }
+  .nav-links a::after {
+    content: ""; position: absolute; left: 0; right: 100%; bottom: -6px; height: 1px; background: var(--accent);
+    transition: right .22s ease;
+  }
+  .nav-links a:hover::after { right: 0; }
+  .nav-actions { display: flex; align-items: center; gap: 12px; }
+  .menu-toggle { display: none; }
+
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .nav-actions .btn { display: none; }
+    .menu-toggle {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 44px; height: 44px; border-radius: 50%;
+      border: 1px solid var(--line); background: transparent; cursor: pointer;
+    }
+    .menu-toggle svg { width: 20px; height: 20px; }
+    .mobile-menu {
+      display: none; border-top: 1px solid var(--line); background: var(--cream);
+      padding: 12px 24px 22px;
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu a { display: block; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 1rem; }
+    .mobile-menu .btn { margin-top: 16px; }
+    .mobile-menu .mobile-lang { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-top: 18px; }
+    .mobile-menu .mobile-lang a { font-size: .95rem; color: var(--ink-mute); border: 0; padding: 4px 0; }
+    .mobile-menu .mobile-lang a[aria-current="page"] { color: var(--accent); font-weight: 700; }
+  }
+  @media (min-width: 901px) { .mobile-menu { display: none !important; } }
+
+  /* ---------- hero ---------- */
+  .hero { padding-top: clamp(40px, 6vw, 76px); padding-bottom: clamp(48px, 7vw, 92px); position: relative; overflow: hidden; }
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: -240px; right: -180px;
+    width: 620px; height: 620px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, rgba(192, 66, 44, .13), rgba(192, 66, 44, 0) 62%);
+    pointer-events: none;
+  }
+  .hero-grid { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
+  .hero h1 { margin-bottom: 22px; }
+  .hero h1 em { font-style: italic; color: var(--accent); }
+  .hero .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+  .hero .assure {
+    display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 26px;
+    font-size: .85rem; color: var(--ink-mute);
+  }
+  .hero .assure span { display: inline-flex; align-items: center; gap: 7px; }
+  .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--sage); flex: none; }
+
+  .hero-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 26px 26px 22px;
+    box-shadow: var(--shadow);
+    position: relative;
+  }
+  .hero-card .hc-top {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 16px;
+  }
+  .hc-badge {
+    font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 700;
+    color: var(--accent);
+  }
+  .hc-time { font-size: .78rem; color: var(--ink-mute); }
+  .hc-line { display: flex; gap: 12px; padding: 9px 0; font-size: .9rem; align-items: flex-start; }
+  .hc-line .when { color: var(--ink-mute); font-variant-numeric: tabular-nums; width: 52px; flex: none; font-size: .82rem; padding-top: 2px; }
+  .hc-line .what strong { display: block; font-weight: 600; }
+  .hc-line .what span { color: var(--ink-mute); font-size: .8rem; }
+  .hc-foot { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); font-size: .78rem; color: var(--ink-mute); display: flex; justify-content: space-between; gap: 10px; }
+  .hc-stamp {
+    position: absolute; right: -10px; top: -18px;
+    background: var(--sage); color: #fff;
+    font-size: .64rem; letter-spacing: .16em; text-transform: uppercase;
+    padding: 7px 12px; border-radius: 999px;
+    box-shadow: 0 10px 20px -12px rgba(92, 110, 88, .9);
+  }
+
+  @media (max-width: 880px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-card { order: 2; }
+  }
+
+  /* ---------- problem ---------- */
+  .band { background: var(--cream-2); }
+  .band-deep { background: var(--cream-3); }
+  .problem-head { max-width: 44em; margin-bottom: clamp(30px, 4vw, 48px); }
+  .cards-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    padding: 24px 22px;
+  }
+  .card .num {
+    font-family: var(--serif); font-size: 1.05rem; color: var(--accent);
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 30px; height: 30px; border: 1px solid var(--line); border-radius: 50%;
+    margin-bottom: 14px;
+  }
+  .card h3 { margin-bottom: 8px; font-size: 1.12rem; }
+  .card p { font-size: .93rem; color: var(--ink-soft); }
+  @media (max-width: 860px) { .cards-3 { grid-template-columns: 1fr; } }
+
+  /* ---------- services ---------- */
+  .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .service {
+    display: grid; grid-template-columns: 44px 1fr; gap: 16px;
+    padding: 26px 24px; border: 1px solid var(--line); border-radius: var(--radius-sm);
+    background: #fff;
+    transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+  }
+  .service:hover { border-color: var(--ink); transform: translateY(-2px); box-shadow: 0 18px 36px -30px rgba(20,17,14,.6); }
+  .service .icon { width: 44px; height: 44px; border-radius: 12px; background: var(--cream-2); display: grid; place-items: center; }
+  .service .icon svg { width: 22px; height: 22px; stroke: var(--accent); fill: none; stroke-width: 1.6; }
+  .service h3 { font-size: 1.12rem; margin-bottom: 6px; }
+  .service p { font-size: .93rem; color: var(--ink-soft); }
+  .service .tag { display: inline-block; margin-top: 10px; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-mute); }
+  @media (max-width: 860px) { .services-grid { grid-template-columns: 1fr; } }
+
+  /* ---------- steps ---------- */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-top: 1px solid var(--line); }
+  .step { padding: 26px 22px 0 0; position: relative; }
+  .step::before {
+    content: ""; position: absolute; top: -5px; left: 0; width: 9px; height: 9px; border-radius: 50%;
+    background: var(--accent); box-shadow: 0 0 0 4px var(--cream);
+  }
+  .step .n { font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-mute); display: block; margin-bottom: 10px; }
+  .step h3 { font-size: 1.06rem; margin-bottom: 8px; }
+  .step p { font-size: .9rem; color: var(--ink-soft); }
+  @media (max-width: 900px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } .step { padding-bottom: 24px; } }
+
+  /* ---------- sample ---------- */
+  .sample-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 34px; }
+  .day {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius-sm);
+    padding: 20px 18px;
+  }
+  .day .d { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+  .day h3 { font-size: 1rem; margin-bottom: 8px; }
+  .day ul { margin: 0; padding-left: 16px; font-size: .87rem; color: var(--ink-soft); }
+  .day li { margin-bottom: 5px; }
+  @media (max-width: 900px) { .sample-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 520px) { .sample-grid { grid-template-columns: 1fr; } }
+
+  /* ---------- pricing ---------- */
+  .pricing { background: var(--cream-2); }
+  .price-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: clamp(28px, 4vw, 44px); }
+  .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: stretch; }
+  .plan {
+    display: flex; flex-direction: column;
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 28px 26px;
+    position: relative;
+  }
+  .plan.featured { background: var(--ink); color: var(--cream); border-color: var(--ink); box-shadow: var(--shadow); }
+  .plan.featured h3, .plan.featured .price, .plan.featured li { color: var(--cream); }
+  .plan.featured .plan-sub, .plan.featured .fine { color: rgba(251, 247, 240, .68); }
+  .plan-badge {
+    position: absolute; top: -13px; left: 26px;
+    background: var(--accent); color: #fff;
+    font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 700;
+    padding: 6px 12px; border-radius: 999px;
+  }
+  .plan h3 { font-size: 1.3rem; margin-bottom: 4px; }
+  .plan-sub { font-size: .86rem; color: var(--ink-mute); margin-bottom: 18px; min-height: 2.6em; }
+  .price { font-family: var(--serif); font-size: 2.7rem; line-height: 1; letter-spacing: -0.02em; }
+  .price .cur { font-size: 1.4rem; vertical-align: super; margin-right: 2px; }
+  .price .per { font-family: var(--sans); font-size: .78rem; letter-spacing: .04em; color: var(--ink-mute); margin-left: 6px; }
+  .plan.featured .price .per { color: rgba(251,247,240,.6); }
+  .plan ul { list-style: none; padding: 0; margin: 20px 0 24px; font-size: .9rem; }
+  .plan li { position: relative; padding-left: 22px; margin-bottom: 9px; color: var(--ink-soft); }
+  .plan li::before {
+    content: ""; position: absolute; left: 0; top: .55em;
+    width: 9px; height: 5px; border-left: 1.6px solid var(--sage); border-bottom: 1.6px solid var(--sage);
+    transform: rotate(-45deg);
+  }
+  .plan.featured li::before { border-color: #a9bd9f; }
+  .plan .btn { margin-top: auto; }
+  .plan .fine { font-size: .76rem; color: var(--ink-mute); margin-top: 12px; text-align: center; }
+  .plan-launch { font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
+  .plan.featured .plan-launch { color: #e2856f; }
+  .price .was { font-family: var(--sans); font-size: .95rem; color: var(--ink-mute); text-decoration: line-through; text-decoration-thickness: 1px; margin-right: 10px; vertical-align: .8em; white-space: nowrap; }
+  .plan.featured .price .was { color: rgba(251, 247, 240, .55); }
+  @media (max-width: 900px) { .plans { grid-template-columns: 1fr; } .plan-sub { min-height: 0; } }
+
+  /* ---------- fit ---------- */
+  .fit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .fit-list { list-style: none; padding: 0; margin: 0; }
+  .fit-list li { display: flex; gap: 12px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: .95rem; }
+  .fit-list li:last-child { border-bottom: 0; }
+  .fit-list .mark { flex: none; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: .7rem; margin-top: 2px; }
+  .yes .mark { background: rgba(92,110,88,.14); color: var(--sage); }
+  .no .mark { background: rgba(192,66,44,.12); color: var(--accent); }
+  @media (max-width: 820px) { .fit-grid { grid-template-columns: 1fr; gap: 28px; } }
+
+  /* ---------- faq ---------- */
+  .faq-list { border-top: 1px solid var(--line); }
+  details {
+    border-bottom: 1px solid var(--line);
+    padding: 6px 0;
+  }
+  summary {
+    cursor: pointer;
+    list-style: none;
+    padding: 18px 40px 18px 0;
+    position: relative;
+    font-family: var(--serif);
+    font-size: 1.1rem;
+    color: var(--ink);
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "+"; position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+    font-family: var(--sans); font-size: 1.3rem; color: var(--accent); transition: transform .2s ease;
+  }
+  details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+  details p { font-size: .95rem; color: var(--ink-soft); padding: 0 0 20px; max-width: 62ch; }
+
+  /* ---------- apply ---------- */
+  .apply { background: var(--ink); color: var(--cream); }
+  .apply h2 { color: var(--cream); }
+  .apply .lede { color: rgba(251,247,240,.76); }
+  .apply-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 64px); align-items: start; }
+  .apply-card { background: rgba(251,247,240,.06); border: 1px solid rgba(251,247,240,.16); border-radius: var(--radius); padding: 26px; }
+  .apply-card h3 { color: var(--cream); font-size: 1.15rem; margin-bottom: 14px; }
+  .apply-options { display: grid; gap: 10px; }
+  .option {
+    display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    width: 100%; text-align: left; cursor: pointer;
+    background: transparent; color: var(--cream);
+    border: 1px solid rgba(251,247,240,.22); border-radius: 12px;
+    padding: 14px 16px; font-family: var(--sans); font-size: .95rem;
+    transition: background-color .18s ease, border-color .18s ease;
+  }
+  .option:hover { background: rgba(251,247,240,.09); border-color: rgba(251,247,240,.4); }
+  .option .opt-name { font-weight: 600; }
+  .option .opt-price { font-family: var(--serif); font-size: 1.12rem; }
+  .apply-note { margin-top: 16px; font-size: .82rem; color: rgba(251,247,240,.55); }
+  .apply-list { list-style: none; padding: 0; margin: 18px 0 0; font-size: .92rem; color: rgba(251,247,240,.8); }
+  .apply-list li { padding: 8px 0; border-top: 1px solid rgba(251,247,240,.12); display: flex; justify-content: space-between; gap: 16px; }
+  .apply-list span:last-child { color: rgba(251,247,240,.55); }
+  @media (max-width: 860px) { .apply-grid { grid-template-columns: 1fr; } }
+
+  /* ---------- footer ---------- */
+  footer { background: var(--ink); color: rgba(251,247,240,.62); padding: 40px 0 32px; border-top: 1px solid rgba(251,247,240,.12); }
+  .foot-grid { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; font-size: .84rem; }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 20px; }
+  .foot-links a:hover { color: var(--cream); }
+  .foot-lang { margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .82rem; }
+  .foot-lang a { color: rgba(251,247,240,.62); }
+  .foot-lang a:hover { color: var(--cream); }
+  .foot-lang a[aria-current="page"] { color: var(--cream); font-weight: 700; }
+  .foot-brand { display: flex; align-items: center; gap: 10px; color: var(--cream); }
+  .foot-brand .seal { width: 28px; height: 28px; font-size: .78rem; }
+  .disclaimer { margin-top: 26px; font-size: .74rem; line-height: 1.6; color: rgba(251,247,240,.42); max-width: 78ch; }
+
+  /* ---------- toast ---------- */
+  .toast {
+    position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px);
+    background: var(--ink); color: var(--cream);
+    padding: 13px 20px; border-radius: 999px; font-size: .88rem;
+    box-shadow: 0 20px 40px -20px rgba(0,0,0,.6);
+    opacity: 0; pointer-events: none; transition: opacity .22s ease, transform .22s ease; z-index: 100;
+    max-width: min(92vw, 560px); text-align: center;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  /* ---------- mobile sticky cta ---------- */
+  .mobile-cta { display: none; }
+  @media (max-width: 720px) {
+    .mobile-cta {
+      display: flex; gap: 10px; align-items: center; justify-content: space-between;
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+      background: rgba(251,247,240,.94);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--line);
+    }
+    .mobile-cta .from { font-size: .78rem; color: var(--ink-mute); line-height: 1.3; }
+    .mobile-cta .from strong { display: block; font-size: .95rem; color: var(--ink); font-family: var(--serif); }
+    body { padding-bottom: 74px; }
+  }
+
+  /* ---------- reveal ---------- */
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+
+<!-- ============================== HEADER ============================== -->
+<header class="site-header" id="top">
+  <div class="lang-bar">
+    <div class="wrap">
+      <span class="lang-label">Language</span>
+      <nav class="lang-links" aria-label="Language">
+        <a href="index.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        <a href="ja.html" hreflang="ja" lang="ja">日本語</a>
+        <a href="zh-tw.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        <a href="vi.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+      </nav>
+    </div>
+  </div>
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#top">
+        <span class="seal" aria-hidden="true">서</span>
+        <span>
+          <span class="name">Seoul K-Culture Concierge</span>
+          <span class="tag">Tables · Salons · Itineraries</span>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="#problem">Why it's hard</a>
+        <a href="#services">What I book</a>
+        <a href="#pricing">Plans</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="#pricing">See plans</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="wrap" style="padding:0">
+      <a href="#problem">Why it's hard</a>
+      <a href="#services">What I book</a>
+      <a href="#pricing">Plans</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-primary btn-block" href="#pricing">See plans</a>
+      <div class="mobile-lang">
+        <a href="index.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        <a href="ja.html" hreflang="ja" lang="ja">日本語</a>
+        <a href="zh-tw.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        <a href="vi.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================== HERO ============================== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Seoul · English · No Korean number</p>
+      <h1>You found the restaurant.<br>Now get <em>the table.</em></h1>
+      <p class="lede">
+        Seoul's best places live inside booking systems that assume you speak Korean: CatchTable's Korean app,
+        Naver reservations behind an ID, phone lines that answer in Korean. I book them for you — and build
+        the three to five days around them.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pricing">See plans — from $9</a>
+        <a class="btn btn-ghost" href="#how">How it works</a>
+      </div>
+      <div class="assure">
+        <span><i class="dot"></i>Reply within 12 hours</span>
+        <span><i class="dot"></i>Booked through CatchTable, Naver or phone</span>
+        <span><i class="dot"></i>You pay the venue directly</span>
+      </div>
+    </div>
+
+    <aside class="hero-card" aria-label="Example confirmation">
+      <span class="hc-stamp">Confirmed</span>
+      <div class="hc-top">
+        <span class="hc-badge">Seoul · 4-day plan</span>
+        <span class="hc-time">Day 2 of 4</span>
+      </div>
+      <div class="hc-line"><span class="when">09:30</span><span class="what"><strong>Gyeongbokgung Palace</strong><span>Hanbok rented, guard ceremony at 10:00</span></span></div>
+      <div class="hc-line"><span class="when">12:30</span><span class="what"><strong>Ikseon-dong lunch</strong><span>Hanok alley · walk-in time advised</span></span></div>
+      <div class="hc-line"><span class="when">17:00</span><span class="what"><strong>Tea in Insadong</strong><span>Reserved for 2 · 90 minutes</span></span></div>
+      <div class="hc-line"><span class="when">19:00</span><span class="what"><strong>Gwangjang Market</strong><span>Bindaetteok, mayak gimbap · cash</span></span></div>
+      <div class="hc-foot"><span>Naver Map pins included</span><span>EN / KO addresses</span></div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============================== PROBLEM ============================== -->
+<section class="band" id="problem">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">The real obstacle</p>
+      <h2>Seoul is easy. Booking Seoul is not.</h2>
+      <p class="lede" style="margin-top:18px">
+        Getting around is simple, food is everywhere, and the city is safe. The friction sits in one place:
+        the reservation. Three walls, in this order.
+      </p>
+    </div>
+    <div class="cards-3">
+      <article class="card reveal">
+        <span class="num">1</span>
+        <h3>The Korean-only app</h3>
+        <p>CatchTable's Korean app wants a 010 phone number at sign-up. The English version works without one,
+           but only covers restaurants that joined it — and the ones you saw on Instagram often didn't.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">2</span>
+        <h3>The ten-minute phone call</h3>
+        <p>Small restaurants, hair salons and K-beauty shops take bookings by phone, in Korean, and don't answer
+           email. A front desk can help — until the front desk is closed, or the line is busy all afternoon.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">3</span>
+        <h3>The sold-out wall</h3>
+        <p>Popular places open slots days ahead and fill them from inside Korea. By the time you land, the
+           19:00 seat is gone — and the waitlist tablet at the door is also in Korean.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== SERVICES ============================== -->
+<section id="services">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">What I actually do</p>
+      <h2>Four things, done properly.</h2>
+    </div>
+    <div class="services-grid">
+      <article class="service reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4v7a3 3 0 0 0 6 0V4M7 4v16"/><path d="M17 4c-1.5 2-2 4.5-2 7 0 2 .7 3 2 3v6"/></svg></div>
+        <div>
+          <h3>Restaurant reservations</h3>
+          <p>From Michelin counters to a 12-seat noodle shop. I book through CatchTable Global, Naver Booking,
+             direct calls and Instagram DMs — whichever the restaurant actually uses — then send you the
+             confirmation and the Korean address.</p>
+          <span class="tag">Table for one included</span>
+        </div>
+      </article>
+      <article class="service reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c3 3 5 6 5 9a5 5 0 0 1-10 0c0-3 2-6 5-9Z"/><path d="M9 14c1.5 1 4.5 1 6 0"/></svg></div>
+        <div>
+          <h3>Hair salons &amp; K-beauty</h3>
+          <p>Cut, colour, perm or a scalp treatment at a salon that suits your hair and your budget — and,
+             where it exists, a stylist who works in English. I confirm the price range and the length
+             surcharge before you sit down.</p>
+          <span class="tag">Weekday slots usually available</span>
+        </div>
+      </article>
+      <article class="service reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg></div>
+        <div>
+          <h3>A 3–5 day K-culture plan</h3>
+          <p>One district a day, not five. Food, drama locations and beauty shopping woven into a route with
+             real travel times, opening days and a backup for each stop — with Naver Map pins you can
+             follow offline once loaded.</p>
+          <span class="tag">Built around your bookings</span>
+        </div>
+      </article>
+      <article class="service reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 15a3 3 0 0 1-3 3H8l-5 3V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3Z"/><path d="M8 9h8M8 13h5"/></svg></div>
+        <div>
+          <h3>On-trip support</h3>
+          <p>Something changed, somewhere is closed, the queue is two hours long: message me. Same-day
+             re-bookings, neighbourhood swaps and quick translations, through WhatsApp or KakaoTalk while
+             you're in the country.</p>
+          <span class="tag">Premium plans</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== HOW ============================== -->
+<section class="band" id="how">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">How it works</p>
+      <h2>Four steps, no back-and-forth.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <span class="n">Step 01</span>
+        <h3>Tell me the trip</h3>
+        <p>Dates, area you're staying in, who's coming, and the three things you don't want to miss. Three minutes, once.</p>
+      </div>
+      <div class="step reveal">
+        <span class="n">Step 02</span>
+        <h3>Get the plan or the shortlist</h3>
+        <p>A route or a booking brief with two alternatives per slot, and what each one costs you in time.</p>
+      </div>
+      <div class="step reveal">
+        <span class="n">Step 03</span>
+        <h3>I book, you confirm</h3>
+        <p>Screenshots, the Korean confirmation text, and the address in both languages. Deposits, if any, are paid by you to the venue.</p>
+      </div>
+      <div class="step reveal">
+        <span class="n">Step 04</span>
+        <h3>Show up</h3>
+        <p>Your name is on the list. If a place falls through, I'm already on the alternatives.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== SAMPLE ============================== -->
+<section id="sample">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">A sample frame</p>
+      <h2>What four days can look like.</h2>
+      <p class="lede" style="margin-top:18px">
+        One example, not a template. Every plan is rebuilt around your dates, your hotel and what you actually
+        want to eat.
+      </p>
+    </div>
+    <div class="sample-grid">
+      <article class="day reveal">
+        <p class="d">Day 1</p>
+        <h3>Myeongdong &amp; Namsan</h3>
+        <ul>
+          <li>Check in, T-money card</li>
+          <li>Street food, walked once before buying</li>
+          <li>Cable car up for dusk at the tower</li>
+        </ul>
+      </article>
+      <article class="day reveal">
+        <p class="d">Day 2</p>
+        <h3>Jongno &amp; the palaces</h3>
+        <ul>
+          <li>Gyeongbokgung, hanbok, 10:00 ceremony</li>
+          <li>Ikseon-dong lunch</li>
+          <li>Gwangjang Market dinner</li>
+        </ul>
+      </article>
+      <article class="day reveal">
+        <p class="d">Day 3</p>
+        <h3>Seongsu &amp; the river</h3>
+        <ul>
+          <li>Olive Young before the crowds</li>
+          <li>Seoul Forest, long lunch</li>
+          <li>Han River picnic at Yeouido</li>
+        </ul>
+      </article>
+      <article class="day reveal">
+        <p class="d">Day 4</p>
+        <h3>Hongdae &amp; out</h3>
+        <ul>
+          <li>Brunch, last shopping</li>
+          <li>AREX to Incheon</li>
+          <li>Tax refund before security</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PRICING ============================== -->
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="price-head reveal">
+      <div>
+        <p class="eyebrow">Plans</p>
+        <h2>Pay for the booking, not the guesswork.</h2>
+      </div>
+      <p class="small muted" style="max-width:26em">
+        One-off prices in USD. No subscription. You pay the restaurant, salon or shop directly — nothing is
+        marked up.
+      </p>
+    </div>
+
+    <div class="plans">
+      <!-- BASIC -->
+      <article class="plan reveal" id="plan-basic">
+        <h3>Basic</h3>
+        <p class="plan-sub">One booking, handled end to end.</p>
+        <p class="plan-launch">Launch price</p>
+        <div class="price"><span class="was">$15</span><span class="cur">$</span>9<span class="per">one-off</span></div>
+        <ul>
+          <li>1 reservation request <span class="muted">(restaurant or K-beauty)</span></li>
+          <li>Booked via CatchTable Global, Naver or phone</li>
+          <li>Confirmation screenshot + Korean address card</li>
+          <li>Two alternatives if the first is full</li>
+          <li>48-hour turnaround</li>
+        </ul>
+        <button class="btn btn-ghost btn-block" data-tier="basic" data-plan="Basic" data-price="9">
+          Start with Basic
+        </button>
+        <p class="fine">Best if you have one dinner that matters.</p>
+      </article>
+
+      <!-- STANDARD -->
+      <article class="plan featured reveal" id="plan-standard">
+        <span class="plan-badge">Most booked</span>
+        <h3>Standard</h3>
+        <p class="plan-sub">The tables plus the days around them.</p>
+        <p class="plan-launch">Launch price</p>
+        <div class="price"><span class="was">$29</span><span class="cur">$</span>19<span class="per">one-off</span></div>
+        <ul>
+          <li>Everything in Basic</li>
+          <li>Custom 3–5 day itinerary, hour by hour</li>
+          <li>2 reservations included</li>
+          <li>Seoul K-Culture Insider Guide PDF included <span class="muted">($4.90 value)</span></li>
+          <li>Naver Map pins + Korean ordering cheat sheet</li>
+          <li>One revision round · 72-hour turnaround</li>
+        </ul>
+        <button class="btn btn-primary btn-block" data-tier="standard" data-plan="Standard" data-price="19">
+          Get the Standard plan
+        </button>
+        <p class="fine">The usual choice for a first trip to Seoul.</p>
+      </article>
+
+      <!-- PREMIUM -->
+      <article class="plan reveal" id="plan-premium">
+        <h3>Premium</h3>
+        <p class="plan-sub">The whole trip, with someone on the line.</p>
+        <p class="plan-launch">Launch price</p>
+        <div class="price"><span class="was">$49</span><span class="cur">$</span>39<span class="per">one-off</span></div>
+        <ul>
+          <li>Everything in Standard</li>
+          <li>Up to 4 reservations included</li>
+          <li>Seoul K-Culture Insider Guide PDF included <span class="muted">($4.90 value)</span></li>
+          <li>Transport notes between stops</li>
+          <li>In-trip support on WhatsApp / KakaoTalk</li>
+          <li>Priority 24-hour turnaround</li>
+        </ul>
+        <button class="btn btn-ghost btn-block" data-tier="premium" data-plan="Premium" data-price="39">
+          Go Premium
+        </button>
+        <p class="fine">For a 5-day trip or a group of three or more.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FIT ============================== -->
+<section id="fit">
+  <div class="wrap fit-grid">
+    <div class="reveal">
+      <p class="eyebrow">Good fit</p>
+      <h2 style="margin-bottom:18px">Who this is for</h2>
+      <ul class="fit-list yes">
+        <li><span class="mark">✓</span><span>First or second trip to Seoul, 3–7 days, travelling in English.</span></li>
+        <li><span class="mark">✓</span><span>You have two or three places saved and no way to book them.</span></li>
+        <li><span class="mark">✓</span><span>You want the K-food, K-drama and K-beauty version of the city, not the generic list.</span></li>
+        <li><span class="mark">✓</span><span>Solo travellers — most Seoul restaurants make online booking for one impossible.</span></li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">Not a fit</p>
+      <h2 style="margin-bottom:18px">What I don't do</h2>
+      <ul class="fit-list no">
+        <li><span class="mark">✕</span><span>Flights, hotels or visa advice.</span></li>
+        <li><span class="mark">✕</span><span>Medical or dermatology procedures — that's a clinic, not a concierge.</span></li>
+        <li><span class="mark">✕</span><span>Guarantee a table at a place that is genuinely full. You get alternatives, honestly stated.</span></li>
+        <li><span class="mark">✕</span><span>Pay deposits or bills on your behalf. You pay venues directly, always.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FAQ ============================== -->
+<section class="band" id="faq">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">Questions</p>
+      <h2>Before you book.</h2>
+    </div>
+    <div class="faq-list reveal">
+      <details>
+        <summary>Do I need a Korean phone number?</summary>
+        <p>No. That's the point. I use my own Korean number and accounts where a booking requires one, and the
+          English tools (CatchTable Global, Instagram, email) where they work better. Your home number is enough
+          for the venue to reach you if something changes.</p>
+      </details>
+      <details>
+        <summary>Can you get me into a place that's fully booked?</summary>
+        <p>Sometimes, not always — and anyone who promises otherwise is guessing. What I do: check the exact
+          release time for slots, use remote waitlists, time a walk-in properly, and hold a strong alternative in
+          the same neighbourhood so the evening still works.</p>
+      </details>
+      <details>
+        <summary>How fast is this, really?</summary>
+        <p>Messages answered within 12 hours, usually much sooner. A Basic booking is typically confirmed in
+          24–48 hours. A Standard or Premium itinerary takes 72 hours, or 24 hours if your trip starts within
+          a week. Same-day requests are possible — ask first, before paying.</p>
+      </details>
+      <details>
+        <summary>Do I pay the restaurant through you?</summary>
+        <p>No. You pay the venue directly, at the table, in won. A few restaurants take a reservation deposit
+          through CatchTable — that is paid by you, on your card, and the rules are quoted to you before you
+          confirm. I never handle your money.</p>
+      </details>
+      <details>
+        <summary>What if the place is closed on the day?</summary>
+        <p>Closure days, break times and last orders are checked before I propose anything — Seoul closes more
+          than visitors expect, and not on a single fixed weekday. If something changes after booking, I tell you
+          and move you to the listed alternative.</p>
+      </details>
+      <details>
+        <summary>Are you affiliated with CatchTable, Naver or Olive Young?</summary>
+        <p>No. This is an independent service run by one person in Seoul, using those platforms the same way you
+          would if you had a Korean number. No brand here endorses or sponsors it.</p>
+      </details>
+      <details>
+        <summary>What happens if you can't do it?</summary>
+        <p>I tell you before you pay. If the dates can't be covered or the request isn't realistic, you get an
+          honest no and a suggestion for what would work instead — that reply is free.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== APPLY ============================== -->
+<section class="apply" id="apply">
+  <div class="wrap apply-grid">
+    <div class="reveal">
+      <p class="eyebrow" style="color:#e2856f">Start here</p>
+      <h2>Send the dates. I'll reply with what's possible.</h2>
+      <p class="lede" style="margin-top:20px">
+        Pick a plan and you'll go straight to the request form. Tell me the dates, where you're staying and the
+        one place you'd be disappointed to miss — I'll come back with a plan, a confirmation, or an honest no.
+      </p>
+      <ul class="apply-list">
+        <li><span>Reply time</span><span>Under 12 hours</span></li>
+        <li><span>Booking window</span><span>Up to 60 days ahead</span></li>
+        <li><span>Languages</span><span>English · 한국어</span></li>
+        <li><span>Cancellation</span><span>Full refund before work starts</span></li>
+      </ul>
+    </div>
+
+    <div class="apply-card reveal">
+      <h3>Choose a plan</h3>
+      <div class="apply-options">
+        <button class="option" data-tier="basic" data-plan="Basic" data-price="9">
+          <span><span class="opt-name">Basic</span><br><span class="small" style="color:rgba(251,247,240,.6)">1 booking</span></span>
+          <span class="opt-price">$9</span>
+        </button>
+        <button class="option" data-tier="standard" data-plan="Standard" data-price="19">
+          <span><span class="opt-name">Standard</span><br><span class="small" style="color:rgba(251,247,240,.6)">Itinerary + 2 bookings + PDF</span></span>
+          <span class="opt-price">$19</span>
+        </button>
+        <button class="option" data-tier="premium" data-plan="Premium" data-price="39">
+          <span><span class="opt-name">Premium</span><br><span class="small" style="color:rgba(251,247,240,.6)">Full trip + up to 4 bookings + support + PDF</span></span>
+          <span class="opt-price">$39</span>
+        </button>
+      </div>
+      <p class="apply-note">
+        Requests are answered within 12 hours. Nothing is charged until your dates and the first booking
+        are confirmed with you.
+      </p>
+      <!-- WIRING NOTE (not shown): the three buttons above and the ten plan buttons in #pricing all carry
+           data-tier / data-plan / data-price and run startPlan() from the script at the bottom of this
+           page. Put your Stripe Payment Link, Gumroad or Tally URL into CONFIG.checkout to make them live. -->
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <a class="foot-brand" href="#top">
+        <span class="seal" aria-hidden="true">서</span>
+        <span>Seoul K-Culture Concierge</span>
+      </a>
+      <div class="foot-links">
+        <a href="#services">Services</a>
+        <a href="#pricing">Plans</a>
+        <a href="#faq">FAQ</a>
+        <a href="#apply">Start a request</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+      </div>
+    </div>
+    <p class="foot-lang">
+      <a href="index.html" hreflang="en" lang="en" aria-current="page">English</a>
+      <a href="ja.html" hreflang="ja" lang="ja">日本語</a>
+      <a href="zh-tw.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+      <a href="vi.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+    </p>
+    <p class="disclaimer">
+      Independent concierge service based in Seoul, Korea. Not affiliated with, endorsed by or sponsored by
+      CatchTable, Naver, Kakao or Olive Young. Restaurant, salon and shop details, opening days and prices are
+      those of the venues and can change without notice — every booking is confirmed with the venue before it is
+      sent to you. © 2027 Seoul K-Culture Concierge.
+    </p>
+  </div>
+</footer>
+
+<!-- mobile bottom CTA -->
+<div class="mobile-cta">
+  <div class="from"><strong>From $9</strong>one-off, no subscription</div>
+  <a class="btn btn-primary btn-sm" href="#pricing">See plans</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* =====================================================================
+   CONFIG — connect checkout and form links here.
+   ---------------------------------------------------------------------
+   Each tier takes a URL. Works with Stripe Payment Links, Gumroad,
+   Lemon Squeezy, Tally, Google Forms — anything with a link.
+
+   const CONFIG = {
+     checkout: {
+       basic:    "https://buy.stripe.com/xxxxxxxx",
+       standard: "https://buy.stripe.com/yyyyyyyy",
+       premium:  "https://buy.stripe.com/zzzzzzzz"
+     },
+     form:  "https://tally.so/r/xxxxxx",   // optional: one form for all tiers
+     email: "hello@your-domain.com"        // fallback: opens a pre-filled email
+   };
+
+   Order of use: tier checkout link → shared form (tier passed as ?tier=)
+   → email fallback. Empty strings are skipped.
+   ===================================================================== */
+const CONFIG = {
+  checkout: { basic: "", standard: "", premium: "" },
+  form: "",
+  email: "hello@example.com"
+};
+
+const TIER_LABEL = { basic: "Basic ($9)", standard: "Standard ($19)", premium: "Premium ($39)" };
+
+function toast(message) {
+  const el = document.getElementById("toast");
+  el.textContent = message;
+  el.classList.add("show");
+  clearTimeout(el._t);
+  el._t = setTimeout(() => el.classList.remove("show"), 4200);
+}
+
+function startPlan(tier, planName, price) {
+  const checkout = (CONFIG.checkout[tier] || "").trim();
+  if (checkout) {
+    window.location.href = checkout;
+    return;
+  }
+  if ((CONFIG.form || "").trim()) {
+    const base = CONFIG.form.trim();
+    const url = base + (base.includes("?") ? "&" : "?") + "tier=" + encodeURIComponent(tier);
+    window.location.href = url;
+    return;
+  }
+  if ((CONFIG.email || "").trim() && !CONFIG.email.includes("example.com")) {
+    const subject = "Seoul concierge — " + (planName || tier) + " ($" + price + ") request";
+    const body = [
+      "Hi,",
+      "",
+      "I'd like the " + (planName || tier) + " plan ($" + price + ").",
+      "",
+      "Dates in Seoul:",
+      "Where I'm staying:",
+      "Number of people:",
+      "The one place I don't want to miss:",
+      "",
+      "Thanks!"
+    ].join("\n");
+    window.location.href = "mailto:" + CONFIG.email.trim() +
+      "?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(body);
+    return;
+  }
+  toast("Checkout link not connected yet — add it in CONFIG.checkout.");
+}
+
+document.querySelectorAll("[data-tier]").forEach(function (btn) {
+  btn.addEventListener("click", function (event) {
+    event.preventDefault();
+    startPlan(btn.dataset.tier, btn.dataset.plan, btn.dataset.price);
+  });
+});
+
+/* header shadow on scroll */
+const header = document.querySelector(".site-header");
+const onScroll = () => header.classList.toggle("is-stuck", window.scrollY > 8);
+onScroll();
+window.addEventListener("scroll", onScroll, { passive: true });
+
+/* mobile menu */
+const toggle = document.getElementById("menuToggle");
+const menu = document.getElementById("mobileMenu");
+if (toggle && menu) {
+  toggle.addEventListener("click", () => {
+    const open = menu.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  });
+  menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+    menu.classList.remove("open");
+    toggle.setAttribute("aria-expanded", "false");
+  }));
+}
+
+/* gentle reveal on scroll */
+const revealEls = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("in");
+        io.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+  revealEls.forEach(el => io.observe(el));
+} else {
+  revealEls.forEach(el => el.classList.add("in"));
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Seoul K-Culture Concierge",
+  "serviceType": "Travel concierge — restaurant, salon and K-beauty reservations, custom itineraries",
+  "areaServed": { "@type": "City", "name": "Seoul" },
+  "availableLanguage": ["en", "ko"],
+  "offers": [
+    { "@type": "Offer", "name": "Basic", "price": "9", "priceCurrency": "USD",
+      "description": "One reservation request via CatchTable Global, Naver or phone, with confirmation and Korean address card. Launch price." },
+    { "@type": "Offer", "name": "Standard", "price": "19", "priceCurrency": "USD",
+      "description": "Custom 3–5 day K-culture itinerary plus 2 reservations, Naver Map pins and the Seoul K-Culture Insider Guide PDF. Launch price." },
+    { "@type": "Offer", "name": "Premium", "price": "39", "priceCurrency": "USD",
+      "description": "Full itinerary, up to 4 reservations, transport notes, in-trip support on WhatsApp or KakaoTalk and the Seoul K-Culture Insider Guide PDF. Launch price." }
+  ]
+}
+</script>
+</body>
+</html>
