@@ -477,7 +477,79 @@
   body { line-height: 1.75; }
   h1 { font-size: clamp(2.2rem, 5.6vw, 3.9rem); }
   .eyebrow { letter-spacing: .18em; }
-  summary { line-height: 1.55; }</style>
+  summary { line-height: 1.55; }
+
+  /* ---------- VI30 launch coupon (Vietnamese page only) ---------- */
+  .hero-promo {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .45em;
+    margin: 20px 0 0;
+    padding: 9px 17px;
+    border: 1px dashed var(--accent);
+    border-radius: 999px;
+    background: #fff;
+    font-size: .89rem;
+    color: var(--ink-soft);
+  }
+  .hero-promo strong { color: var(--accent); letter-spacing: .1em; }
+  .promo {
+    display: grid;
+    grid-template-columns: 1.3fr .9fr;
+    gap: clamp(18px, 3vw, 32px);
+    align-items: center;
+    margin: 0 0 clamp(26px, 4vw, 40px);
+    padding: clamp(20px, 3vw, 30px);
+    background: #fff;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius);
+    box-shadow: 0 18px 40px -34px rgba(20, 17, 14, .5);
+  }
+  .promo .eyebrow { margin-bottom: 8px; }
+  .promo h3 { font-size: clamp(1.35rem, 2.4vw, 1.75rem); margin-bottom: 10px; }
+  .promo-lede { font-size: .96rem; color: var(--ink-soft); margin-bottom: 10px; }
+  .promo-note { font-size: .78rem; line-height: 1.5; color: var(--ink-mute); }
+  .promo-deal {
+    padding: 18px 20px;
+    background: var(--cream-2);
+    border-radius: var(--radius-sm);
+    text-align: center;
+  }
+  .promo-code-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: .68rem;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+  .promo-code {
+    display: inline-block;
+    padding: 4px 14px;
+    border: 2px dashed var(--accent);
+    border-radius: 8px;
+    background: #fff;
+    font-family: var(--sans);
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: .18em;
+    color: var(--accent);
+  }
+  .promo-rows { list-style: none; margin: 14px 0 0; padding: 0; font-size: .86rem; text-align: left; }
+  .promo-rows li {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 5px 0;
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+  }
+  .promo-rows li:first-child { border-top: 0; }
+  .promo-old { margin-left: auto; color: var(--ink-mute); text-decoration: line-through; text-decoration-thickness: 1px; white-space: nowrap; }
+  .promo-new { min-width: 4.2em; text-align: right; font-weight: 700; color: var(--accent); white-space: nowrap; }
+  @media (max-width: 780px) { .promo { grid-template-columns: 1fr; } }</style>
 </head>
 <body>
 <!-- ============================== HEADER ============================== -->
@@ -553,6 +625,7 @@
         <span><i class="dot"></i>Đặt qua CatchTable, Naver hoặc điện thoại</span>
         <span><i class="dot"></i>Bạn trả tiền trực tiếp cho quán</span>
       </div>
+      <a class="hero-promo" href="#pricing">Ưu đãi khách Việt: <strong>VI30</strong> — giảm 30% mọi gói, Basic còn $6.30</a>
     </div>
 
     <aside class="hero-card" aria-label="Ví dụ xác nhận đặt chỗ">
@@ -766,6 +839,29 @@
         Giá một lần, tính bằng USD, không đăng ký định kỳ. Tiền ăn, tiền làm tóc bạn trả trực tiếp cho quán — tôi không cộng thêm.
       </p>
     </div>
+    <div class="promo reveal">
+      <div>
+        <p class="eyebrow">Ưu đãi khách Việt</p>
+        <h3>Giảm 30% cho khách từ Việt Nam</h3>
+        <p class="promo-lede">
+          Nhập mã <strong>VI30</strong> ở bước thanh toán Payhip — mã giảm 30% cho toàn bộ đơn hàng: cả ba gói và PDF guide.
+        </p>
+        <p class="promo-note">
+          Giá trên là giá sau khi nhập mã. Bạn vẫn thanh toán bằng thẻ của mình như bình thường, và chính sách hoàn tiền không đổi. Mã dành cho khách đặt từ Việt Nam, trong thời gian ra mắt.
+        </p>
+      </div>
+      <div class="promo-deal">
+        <span class="promo-code-label">Mã giảm giá</span>
+        <span class="promo-code">VI30</span>
+        <ul class="promo-rows">
+          <li><span>Basic</span><span class="promo-old">$9</span><span class="promo-new">$6.30</span></li>
+          <li><span>Standard</span><span class="promo-old">$19</span><span class="promo-new">$13.30</span></li>
+          <li><span>Premium</span><span class="promo-old">$39</span><span class="promo-new">$27.30</span></li>
+          <li><span>Seoul K-Culture Insider Guide (PDF)</span><span class="promo-old">$4.90</span><span class="promo-new">$3.43</span></li>
+        </ul>
+      </div>
+    </div>
+
 
     <div class="plans">
       <article class="plan reveal" id="plan-basic">
@@ -938,7 +1034,7 @@
         </button>
       </div>
       <p class="apply-note">
-        Yêu cầu được trả lời trong 12 giờ. Chưa thu tiền cho tới khi bạn xác nhận ngày và chỗ đặt đầu tiên.
+        Yêu cầu được trả lời trong 12 giờ. Chưa thu tiền cho tới khi bạn xác nhận ngày và chỗ đặt đầu tiên. Ở bước thanh toán Payhip, nhập mã VI30 để giảm 30% toàn bộ đơn hàng.
       </p>
     </div>
   </div>
