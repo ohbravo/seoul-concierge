@@ -468,6 +468,15 @@
     body { padding-bottom: 74px; }
   }
 
+  /* ---------- guides ---------- */
+  .guides-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .card.guide { display: flex; flex-direction: column; padding: 26px 24px; }
+  .card.guide .eyebrow { margin-bottom: 10px; font-size: .64rem; letter-spacing: .14em; }
+  .card.guide h3 { margin-bottom: 10px; }
+  .card.guide .guide-meta { margin: 0 0 18px; font-size: .78rem; letter-spacing: .04em; color: var(--ink-mute); }
+  .card.guide .btn { align-self: flex-start; margin-top: auto; }
+  @media (max-width: 860px) { .guides-grid { grid-template-columns: 1fr; } }
+
   /* ---------- reveal ---------- */
   .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
   .reveal.in { opacity: 1; transform: none; }
@@ -868,6 +877,33 @@
         <li><span class="mark">✕</span><span>本当に満席の店の席の保証。代替案を、正直に提示します。</span></li>
         <li><span class="mark">✕</span><span>預かり金や支払いの立て替え。お店へ直接、が原則です。</span></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== GUIDES ============================== -->
+<section class="band-deep" id="guides">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">自分で動くなら</p>
+      <h2>自分で予約する人のための、2冊のガイド。</h2>
+      <p class="lede" style="margin-top:18px">ソウルに住んで書いた短めのPDFです。還付の表、休みの曜日、店で使う言葉——調べるのに時間がかかったところだけをまとめました。購入手続きのあと、Payhipからすぐダウンロードできます。</p>
+    </div>
+    <div class="guides-grid">
+      <article class="card guide reveal">
+        <p class="eyebrow">Seoul K-Culture Insider Guide 2027</p>
+        <h3>Seoul K-Culture Insider Guide（2027年版）</h3>
+        <p>ソウル旅行の実務を19ページに。4日間のモデルルート、エリア別のKフードとKドラマの場所、注文の早見表、席の取り方、当日に使うポケットカード付き。</p>
+        <p class="guide-meta">PDF・19ページ・英語</p>
+        <a class="btn btn-dark btn-sm" href="https://payhip.com/b/5MrEy" target="_blank" rel="noopener">ガイドを買う — $4.90</a>
+      </article>
+      <article class="card guide reveal">
+        <p class="eyebrow">K-Beauty &amp; Olive Young Must-Buy Guide 2027</p>
+        <h3>K-Beauty &amp; オリーブヤング必買ガイド 2027</h3>
+        <p>オリーブヤングで何をカゴに入れるか、肌タイプと予算別に。どの店に入るか、還付の表、2026年の制度変更、店員に見せられる20フレーズのカード付き。32〜33ページ、日本語・英語・繁体字中国語・ベトナム語の4言語。</p>
+        <p class="guide-meta">PDF・32〜33ページ・4言語</p>
+        <a class="btn btn-dark btn-sm" href="https://payhip.com/b/9WKoG" target="_blank" rel="noopener">ガイドを買う — $7.99</a>
+      </article>
     </div>
   </div>
 </section>

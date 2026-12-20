@@ -468,6 +468,15 @@
     body { padding-bottom: 74px; }
   }
 
+  /* ---------- guides ---------- */
+  .guides-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .card.guide { display: flex; flex-direction: column; padding: 26px 24px; }
+  .card.guide .eyebrow { margin-bottom: 10px; font-size: .64rem; letter-spacing: .14em; }
+  .card.guide h3 { margin-bottom: 10px; }
+  .card.guide .guide-meta { margin: 0 0 18px; font-size: .78rem; letter-spacing: .04em; color: var(--ink-mute); }
+  .card.guide .btn { align-self: flex-start; margin-top: auto; }
+  @media (max-width: 860px) { .guides-grid { grid-template-columns: 1fr; } }
+
   /* ---------- reveal ---------- */
   .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
   .reveal.in { opacity: 1; transform: none; }
@@ -861,6 +870,33 @@
         <li><span class="mark">✕</span><span>保證訂到真的客滿的店。我給的是誠實的替代方案。</span></li>
         <li><span class="mark">✕</span><span>代墊訂金或餐費。一律由你直接付給店家。</span></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== GUIDES ============================== -->
+<section class="band-deep" id="guides">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">想自己來的話</p>
+      <h2>給想自己訂位、自己逛的人的兩本指南。</h2>
+      <p class="lede" style="margin-top:18px">住在首爾時寫的短篇 PDF：退稅對照表、公休日、在店裡用得上的句子，只留下最花時間查的部分。結帳後可從 Payhip 直接下載。</p>
+    </div>
+    <div class="guides-grid">
+      <article class="card guide reveal">
+        <p class="eyebrow">Seoul K-Culture Insider Guide 2027</p>
+        <h3>Seoul K-Culture Insider Guide（2027 版）</h3>
+        <p>第一次首爾旅行的實務，19 頁：4 天行程路線、分區的 K-food 與 K-drama 地點、點餐速查表、怎麼真的訂到位子，還有當天用的口袋卡。</p>
+        <p class="guide-meta">PDF・19 頁・英文</p>
+        <a class="btn btn-dark btn-sm" href="https://payhip.com/b/5MrEy" target="_blank" rel="noopener">購買指南 — $4.90</a>
+      </article>
+      <article class="card guide reveal">
+        <p class="eyebrow">K-Beauty &amp; Olive Young Must-Buy Guide 2027</p>
+        <h3>K-Beauty &amp; Olive Young 必買指南 2027</h3>
+        <p>在 Olive Young 該把什麼放進籃子，按膚質與預算：進哪一家分店、退稅對照表、2026 年制度變更，還有一張可以拿給店員看的 20 句櫃檯卡。32–33 頁，英文、日文、繁體中文、越南文 4 種語言。</p>
+        <p class="guide-meta">PDF・32–33 頁・4 種語言</p>
+        <a class="btn btn-dark btn-sm" href="https://payhip.com/b/9WKoG" target="_blank" rel="noopener">購買指南 — $7.99</a>
+      </article>
     </div>
   </div>
 </section>

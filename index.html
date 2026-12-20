@@ -468,6 +468,15 @@
     body { padding-bottom: 74px; }
   }
 
+  /* ---------- guides ---------- */
+  .guides-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .card.guide { display: flex; flex-direction: column; padding: 26px 24px; }
+  .card.guide .eyebrow { margin-bottom: 10px; font-size: .64rem; letter-spacing: .14em; }
+  .card.guide h3 { margin-bottom: 10px; }
+  .card.guide .guide-meta { margin: 0 0 18px; font-size: .78rem; letter-spacing: .04em; color: var(--ink-mute); }
+  .card.guide .btn { align-self: flex-start; margin-top: auto; }
+  @media (max-width: 860px) { .guides-grid { grid-template-columns: 1fr; } }
+
   /* ---------- reveal ---------- */
   .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
   .reveal.in { opacity: 1; transform: none; }
@@ -841,6 +850,33 @@
         <li><span class="mark">✕</span><span>Guarantee a table at a place that is genuinely full. You get alternatives, honestly stated.</span></li>
         <li><span class="mark">✕</span><span>Pay deposits or bills on your behalf. You pay venues directly, always.</span></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== GUIDES ============================== -->
+<section class="band-deep" id="guides">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">Do it yourself</p>
+      <h2>Two guides, if you'd rather book it yourself.</h2>
+      <p class="lede" style="margin-top:18px">Short PDFs written from here — the refund tables, opening days and phrases that took the longest to pin down. Download through Payhip as soon as you check out.</p>
+    </div>
+    <div class="guides-grid">
+      <article class="card guide reveal">
+        <p class="eyebrow">Seoul K-Culture Insider Guide · 2027</p>
+        <h3>Seoul K-Culture Insider Guide (2027)</h3>
+        <p>19 pages on the practical side of a first Seoul trip — a 4-day route, K-food and K-drama spots by neighbourhood, the ordering cheat sheet, how to actually get a table, and a pocket card for the day.</p>
+        <p class="guide-meta">PDF · 19 pages · English</p>
+        <a class="btn btn-dark btn-sm" href="https://payhip.com/b/5MrEy" target="_blank" rel="noopener">Get the guide — $4.90</a>
+      </article>
+      <article class="card guide reveal">
+        <p class="eyebrow">K-Beauty &amp; Olive Young Must-Buy Guide · 2027</p>
+        <h3>K-Beauty &amp; Olive Young Must-Buy Guide 2027</h3>
+        <p>What to put in the basket at Olive Young, by skin type and budget — which store to walk into, the tax-refund table, the 2026 rule changes and a 20-phrase counter card to show the staff. 32–33 pages, in English, Japanese, Traditional Chinese and Vietnamese.</p>
+        <p class="guide-meta">PDF · 32–33 pages · 4 languages</p>
+        <a class="btn btn-dark btn-sm" href="https://payhip.com/b/9WKoG" target="_blank" rel="noopener">Get the guide — $7.99</a>
+      </article>
     </div>
   </div>
 </section>

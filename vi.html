@@ -468,6 +468,15 @@
     body { padding-bottom: 74px; }
   }
 
+  /* ---------- guides ---------- */
+  .guides-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .card.guide { display: flex; flex-direction: column; padding: 26px 24px; }
+  .card.guide .eyebrow { margin-bottom: 10px; font-size: .64rem; letter-spacing: .14em; }
+  .card.guide h3 { margin-bottom: 10px; }
+  .card.guide .guide-meta { margin: 0 0 18px; font-size: .78rem; letter-spacing: .04em; color: var(--ink-mute); }
+  .card.guide .btn { align-self: flex-start; margin-top: auto; }
+  @media (max-width: 860px) { .guides-grid { grid-template-columns: 1fr; } }
+
   /* ---------- reveal ---------- */
   .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
   .reveal.in { opacity: 1; transform: none; }
@@ -947,6 +956,33 @@
         <li><span class="mark">✕</span><span>Bảo đảm có bàn ở nơi thật sự đã kín. Bạn nhận phương án thay thế, nói thật.</span></li>
         <li><span class="mark">✕</span><span>Trả cọc hay trả tiền hộ. Luôn là bạn trả trực tiếp cho quán.</span></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== GUIDES ============================== -->
+<section class="band-deep" id="guides">
+  <div class="wrap">
+    <div class="problem-head reveal">
+      <p class="eyebrow">Nếu bạn muốn tự làm</p>
+      <h2>Hai cuốn cẩm nang, cho người muốn tự đặt chỗ.</h2>
+      <p class="lede" style="margin-top:18px">PDF ngắn viết từ nơi đang sống: bảng hoàn thuế, ngày nghỉ và những câu dùng ở cửa hàng — chỉ giữ phần mất thời gian tra nhất. Thanh toán xong là tải được ngay trên Payhip. Khách ở Việt Nam nhập thêm mã VI30 để giảm 30%.</p>
+    </div>
+    <div class="guides-grid">
+      <article class="card guide reveal">
+        <p class="eyebrow">Seoul K-Culture Insider Guide 2027</p>
+        <h3>Seoul K-Culture Insider Guide (bản 2027)</h3>
+        <p>19 trang về phần thực tế của chuyến Seoul đầu tiên: lịch trình 4 ngày, quán ăn Hàn và địa điểm phim Hàn theo khu, bảng tra khi gọi món, cách đặt được bàn, và thẻ bỏ túi dùng trong ngày.</p>
+        <p class="guide-meta">PDF · 19 trang · tiếng Anh</p>
+        <a class="btn btn-dark btn-sm" href="https://payhip.com/b/5MrEy" target="_blank" rel="noopener">Mua cẩm nang — $4.90</a>
+      </article>
+      <article class="card guide reveal">
+        <p class="eyebrow">K-Beauty &amp; Olive Young Must-Buy Guide 2027</p>
+        <h3>K-Beauty &amp; Olive Young Must-Buy Guide 2027</h3>
+        <p>Nên bỏ gì vào giỏ ở Olive Young, theo loại da và ngân sách: vào cửa hàng nào, bảng hoàn thuế, thay đổi quy định năm 2026, và thẻ 20 câu để đưa nhân viên xem. 32–33 trang, 4 ngôn ngữ: Anh, Nhật, Trung phồn thể, Việt.</p>
+        <p class="guide-meta">PDF · 32–33 trang · 4 ngôn ngữ</p>
+        <a class="btn btn-dark btn-sm" href="https://payhip.com/b/9WKoG" target="_blank" rel="noopener">Mua cẩm nang — $7.99</a>
+      </article>
     </div>
   </div>
 </section>
