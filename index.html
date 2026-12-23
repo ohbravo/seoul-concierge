@@ -429,6 +429,9 @@
   .option .opt-name { font-weight: 600; }
   .option .opt-price { font-family: var(--serif); font-size: 1.12rem; }
   .apply-note { margin-top: 16px; font-size: .82rem; color: rgba(251,247,240,.55); }
+  .faq-list a, .apply-note a { text-decoration: underline; text-underline-offset: 2px; }
+  .faq-list a { color: var(--accent); }
+  .apply-note a { color: #e2856f; }
   .apply-list { list-style: none; padding: 0; margin: 18px 0 0; font-size: .92rem; color: rgba(251,247,240,.8); }
   .apply-list li { padding: 8px 0; border-top: 1px solid rgba(251,247,240,.12); display: flex; justify-content: space-between; gap: 16px; }
   .apply-list li > span:first-child { flex: 0 0 auto; white-space: nowrap; }
@@ -948,6 +951,14 @@
           honest no and a suggestion for what would work instead — that reply is free.</p>
       </details>
       <details>
+        <summary>What happens after I pay?</summary>
+        <p>Payhip emails a receipt with a one-page welcome pack attached. Reply to that email — or write to
+          <a href="mailto:ohbravo@gmail.com">ohbravo@gmail.com</a> — with your dates, number of guests, dietary
+          restrictions, the app you want to chat on (WhatsApp, KakaoTalk, LINE or email) and what you want booked.
+          I answer within 12 hours and start with your first choice. If the dates can't be covered, you get a
+          full refund before any work begins.</p>
+      </details>
+      <details>
         <summary>Can I just buy a guide without booking anything?</summary>
         <p>Yes. The two PDFs are in the <a href="#guides">Guides</a> section below — check out through Payhip
           and the download opens right away, no message needed. If you later want a table or a salon booked,
@@ -964,8 +975,9 @@
       <p class="eyebrow" style="color:#e2856f">Start here</p>
       <h2>Send the dates. I'll reply with what's possible.</h2>
       <p class="lede" style="margin-top:20px">
-        Pick a plan and you'll go straight to the request form. Tell me the dates, where you're staying and the
-        one place you'd be disappointed to miss — I'll come back with a plan, a confirmation, or an honest no.
+        Pick a plan and Payhip's checkout opens — card or PayPal. The confirmation email comes with a one-page
+        welcome pack: reply to it with your dates, where you're staying and the one place you'd be disappointed
+        to miss. I'll come back with a plan, a confirmation, or an honest no.
       </p>
       <ul class="apply-list">
         <li><span>Reply time</span><span>Under 12 hours</span></li>
@@ -993,8 +1005,9 @@
         </button>
       </div>
       <p class="apply-note">
-        Requests are answered within 12 hours. Nothing is charged until your dates and the first booking
-        are confirmed with you.
+        Requests are answered within 12 hours. Pay at checkout, then reply to the confirmation email with your
+        dates — cancel before I start and the full amount comes back on any plan. Not sure your dates work?
+        <a href="mailto:ohbravo@gmail.com">Email first</a> — that reply is free.
       </p>
       <!-- WIRING NOTE (not shown): the three buttons above and the ten plan buttons in #pricing all carry
            data-tier / data-plan / data-price and run startPlan() from the script at the bottom of this
