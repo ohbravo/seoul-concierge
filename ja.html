@@ -480,12 +480,14 @@
 
   /* ---------- guides ---------- */
   .guides-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
-  .card.guide { display: flex; flex-direction: column; padding: 26px 24px; }
+  .card.guide { display: grid; grid-template-columns: 124px minmax(0, 1fr); column-gap: 20px; align-items: start; padding: 26px 24px; }
+  .card.guide .guide-cover { grid-column: 1; grid-row: 1 / span 5; display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); box-shadow: 0 16px 30px -20px rgba(20, 17, 14, .55); }
   .card.guide .eyebrow { margin-bottom: 10px; font-size: .64rem; letter-spacing: .14em; }
   .card.guide h3 { margin-bottom: 10px; }
   .card.guide .guide-meta { margin: 0 0 18px; font-size: .78rem; letter-spacing: .04em; color: var(--ink-mute); }
-  .card.guide .btn { align-self: flex-start; margin-top: auto; }
+  .card.guide .btn { align-self: start; justify-self: start; margin-top: auto; }
   @media (max-width: 860px) { .guides-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 520px) { .card.guide { grid-template-columns: 92px minmax(0, 1fr); column-gap: 14px; padding: 20px 18px; } }
 
   /* ---------- reveal ---------- */
   .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
@@ -903,6 +905,7 @@
     </div>
     <div class="guides-grid">
       <article class="card guide reveal">
+        <img class="guide-cover" src="assets/guide-cover.png" width="620" height="878" alt="Seoul K-Culture Insider Guide（2027年版）の表紙・19ページ・英語版" loading="lazy">
         <p class="eyebrow">Seoul K-Culture Insider Guide 2027</p>
         <h3>Seoul K-Culture Insider Guide（2027年版）</h3>
         <p>ソウル旅行の実務を19ページに。4日間のモデルルート、エリア別のKフードとKドラマの場所、注文の早見表、席の取り方、当日に使うポケットカード付き。</p>
@@ -910,6 +913,7 @@
         <a class="btn btn-dark btn-sm" href="https://payhip.com/b/5MrEy" target="_blank" rel="noopener">ガイドを買う — $4.90</a>
       </article>
       <article class="card guide reveal">
+        <img class="guide-cover" src="assets/kbeauty-cover-ja.png" width="620" height="878" alt="K-Beauty & オリーブヤング必買ガイド 2027（日本語版）の表紙" loading="lazy">
         <p class="eyebrow">K-Beauty &amp; Olive Young Must-Buy Guide 2027</p>
         <h3>K-Beauty &amp; オリーブヤング必買ガイド 2027</h3>
         <p>オリーブヤングで何をカゴに入れるか、肌タイプと予算別に。どの店に入るか、還付の表、2026年の制度変更、店員に見せられる20フレーズのカード付き。32〜33ページ、日本語・英語・繁体字中国語・ベトナム語の4言語。</p>

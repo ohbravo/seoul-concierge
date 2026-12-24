@@ -480,12 +480,14 @@
 
   /* ---------- guides ---------- */
   .guides-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
-  .card.guide { display: flex; flex-direction: column; padding: 26px 24px; }
+  .card.guide { display: grid; grid-template-columns: 124px minmax(0, 1fr); column-gap: 20px; align-items: start; padding: 26px 24px; }
+  .card.guide .guide-cover { grid-column: 1; grid-row: 1 / span 5; display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); box-shadow: 0 16px 30px -20px rgba(20, 17, 14, .55); }
   .card.guide .eyebrow { margin-bottom: 10px; font-size: .64rem; letter-spacing: .14em; }
   .card.guide h3 { margin-bottom: 10px; }
   .card.guide .guide-meta { margin: 0 0 18px; font-size: .78rem; letter-spacing: .04em; color: var(--ink-mute); }
-  .card.guide .btn { align-self: flex-start; margin-top: auto; }
+  .card.guide .btn { align-self: start; justify-self: start; margin-top: auto; }
   @media (max-width: 860px) { .guides-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 520px) { .card.guide { grid-template-columns: 92px minmax(0, 1fr); column-gap: 14px; padding: 20px 18px; } }
 
   /* ---------- reveal ---------- */
   .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
@@ -982,6 +984,7 @@
     </div>
     <div class="guides-grid">
       <article class="card guide reveal">
+        <img class="guide-cover" src="assets/guide-cover.png" width="620" height="878" alt="Bìa cẩm nang Seoul K-Culture Insider Guide (bản 2027, tiếng Anh)" loading="lazy">
         <p class="eyebrow">Seoul K-Culture Insider Guide 2027</p>
         <h3>Seoul K-Culture Insider Guide (bản 2027)</h3>
         <p>19 trang về phần thực tế của chuyến Seoul đầu tiên: lịch trình 4 ngày, quán ăn Hàn và địa điểm phim Hàn theo khu, bảng tra khi gọi món, cách đặt được bàn, và thẻ bỏ túi dùng trong ngày.</p>
@@ -989,6 +992,7 @@
         <a class="btn btn-dark btn-sm" href="https://payhip.com/b/5MrEy" target="_blank" rel="noopener">Mua cẩm nang — $4.90</a>
       </article>
       <article class="card guide reveal">
+        <img class="guide-cover" src="assets/kbeauty-cover-vi.png" width="620" height="878" alt="Bìa cẩm nang K-Beauty & Olive Young Must-Buy Guide 2027 (bản tiếng Việt)" loading="lazy">
         <p class="eyebrow">K-Beauty &amp; Olive Young Must-Buy Guide 2027</p>
         <h3>K-Beauty &amp; Olive Young Must-Buy Guide 2027</h3>
         <p>Nên bỏ gì vào giỏ ở Olive Young, theo loại da và ngân sách: vào cửa hàng nào, bảng hoàn thuế, thay đổi quy định năm 2026, và thẻ 20 câu để đưa nhân viên xem. 32–33 trang, 4 ngôn ngữ: Anh, Nhật, Trung phồn thể, Việt.</p>
